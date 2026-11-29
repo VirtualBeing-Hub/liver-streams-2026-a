@@ -1,0 +1,195 @@
+## 晚安回复
+
+---
+generatedAt: "2026-11-29T15:51:12.146Z"
+sourceHighlight: "录制-21484828-20261129-210254-399-米帕轴 黄金矿工排队狂欢_AI_HIGHLIGHT.txt"
+provider: "daiYu"
+model: "gpt-6-luna"
+fallback: false
+attempts:
+  - provider: "daiYu"
+    model: "gpt-6-luna"
+    status: "success"
+    finishReason: "completed"
+    maxTokens: 100000
+    completionTokens: 465
+    promptTokens: 26305
+    cachedTokens: 4224
+    cacheWriteTokens: 0
+    reasoningTokens: 372
+    apiModeRequested: "responses"
+    apiModeUsed: "responses"
+    sharedPromptCacheKey: "e2cf1d1284d1b29ad700178bebebb73869cedba07e65b208a6ef6be013930ff8"
+    sharedPromptPrefixChars: 33969
+    explicitPromptCache: "implicit_routed"
+    promptCacheRolloutBucket: 4210
+    totalTokens: 26770
+    requestId: "2008af96-47f4-4ab2-a32c-c80d0f804718"
+    responseId: "resp_0c7d2f92503a2e33016b0c49e736bc87d09af1b51828736d44"
+    requestStarted: true
+---
+黄金矿工这场从“尺子物理外挂”一路抓石头抓空气，最后还买了三百多的冰冻箱，轴芯笑得不行；挖着挖着又体验上当领导，商务局太有戏了。都播到这么晚了，小轴快歇歇，明天还要开台呢，别熬太狠啦。
+
+---
+
+## Highlight
+
+【摘要】(保留率: 前35%热度 + 10%随机)
+---
+[0m] 🔥 [UNKNOWN] 嗯嗯。[UNKNOWN] 你有点。[UNKNOWN] 嗯。[UNKNOWN] 嗯嗯  (💬 全都不要了😫全都不要了😫全都不要了😫(x3) / 不要轴芯了不要pts了不要tps了 / 偷看 / 完了这回是真不要了完了这回是真不要了完了这回是真不要了 / 不要轴芯了不要ldc了不要轴芯了不要ldc了不要轴芯了不要ldc了)
+[3m] 🔥 [UNKNOWN] 啦。[UNKNOWN] 嗯嗯。[UNKNOWN] 那也点。[UNKNOWN] 啦。[UNKNOWN] hello。[UNKNOWN] hello hello晚上好晚上好。[UNKNOWN] 晚上好啊。[UNKNOWN] Hello hello晚上好晚上好。[UNKNOWN] 大伙子听一下音量的很对  (💬 轴不要芯了😣轴不要芯了😣轴不要芯了😣轴不要芯了😣轴不要芯了😣(x6) / 这次真不要了😭这次真不要了😭这次真不要了😭(x3) / 不要轴芯了😢不要轴芯了😢不要轴芯了😢不要轴芯了😢不要轴芯了😢不要轴芯了(x3) / 五个字😭五个字😭五个字😭五个字😭五个字😭五个字😭 / 不要holy谢了😭不要holy谢了😭不要holy谢了😭不要holy谢了😭)
+[6m] 🔥 [UNKNOWN] 对的我的声音大小还好吗。[UNKNOWN] 可是今天有一个很意外的事情。[UNKNOWN] 就是我在调你们俩。[UNKNOWN] OPZ的音量的时候。[UNKNOWN] 我给咪咪拉到很大。[UNKNOWN] 然后给小九拉到很大。[UNKNOWN] 我我。[UNKNOWN] 支架调过了现在已经调到很大了  (💬 米帕感觉可以大一点(x3) / 妈妈😭妈妈😭妈妈😭妈妈😭妈妈😭妈妈😭妈妈😭妈妈😭 / 要轴芯了🥰要轴芯了🥰要轴芯了🥰要轴芯了🥰 / i要了要了要了要了要了要了要了要了 / [轴伊Joi收藏集动态表情包_猴])
+[6m] 🔥 [UNKNOWN] 是的。[UNKNOWN] 我给你的音量。[UNKNOWN] 好像我看看是多少。[UNKNOWN] 好像是六十多。[UNKNOWN] 然后给迷你的音量是二百。[UNKNOWN] 我等一下啊。[UNKNOWN] 我看一下我这边的设置啊。[UNKNOWN] 那我这边我的是我。[UNKNOWN] 我这边看唱之后应该  (💬 电脑眠眠猫🐱电脑眠眠猫🐱电脑眠眠猫🐱电脑眠眠猫🐱电脑眠眠猫🐱电脑眠眠猫 / 别急 / 要轴芯了😆要轴芯了😆要轴芯了😆要轴芯了😆要轴芯了😆要轴芯了😆要轴芯了 / 声音好小啊 / 米小中小)
+[6m] 🔥 [UNKNOWN] 是嗯就是我直播间的怎么样呢。[UNKNOWN] Ok大家听他们的声音怎么样。[UNKNOWN] 呢 Ok大家听音量怎么样如何呢。[UNKNOWN] 是的。[UNKNOWN] 怎么说。[UNKNOWN] hello hello。[UNKNOWN] 都很好。[UNKNOWN] 这边我这边好像他们说都ok  (💬 KUSA(x8) / 睡了 / 二百！ / 拉大米米！ / 米米号小声)
+[7m] 🔥 [UNKNOWN] 嗯OK我这边也没有问题。[UNKNOWN] 好的我们怎么说。[UNKNOWN] 我们直接竞技吗。[UNKNOWN] 还是说要合作合合作对抗一下。[UNKNOWN] 我们先竞技就是竞技。[UNKNOWN] 的差不多的就是音。[UNKNOWN] 他俩还可爱的然后再合作。[UNKNOWN] 就是避免反目成仇的戏房戏码是吧  (💬 KUSA(x10) / 爱心 / 第一次觉得轴声音是最大的 / 怎么一进来都在刷要轴芯了 咂摸个似呢 / 要开撕了吗)
+[7m] 🔥 [UNKNOWN] 对啊对啊啊唉。[UNKNOWN] 低开高走的行啊。[UNKNOWN] 但是我想着不是还不太会吗。[UNKNOWN] 要不然合合做模式了。[UNKNOWN] 先学一下操作。[UNKNOWN] 你看我俩肘机台。[UNKNOWN] 你怎么他俩偷恋了我呀。[UNKNOWN] 哎呀偷偷你先睡觉一觉哦。[UNKNOWN] 对昨天他们测试太晚  (💬 KUSA(x11) / 今天扯头花吗 / 直接打生打死 / 都会玩吗[dog] / 好贴心)
+[7m] 🔥 [UNKNOWN] 我已经昏睡了。[UNKNOWN] 嗯初中生是要早睡的。[UNKNOWN] 嗯要上补习班了要嗯对呀。[UNKNOWN] 周末补习完。[UNKNOWN] 那我们现在小来友谊赛小来。[UNKNOWN] 那我们友谊赛一下下。[UNKNOWN] 嗯然后再开始撕叉。[UNKNOWN] 那我来开是吧 Ok ok  (💬 KUSA(x12) / 要被肘击了；； / 背着你偷偷约会了 / 爱心 / 早睡正确的)
+[8m] 🔥 [UNKNOWN] 我要开那我们是对哎呀。[UNKNOWN] 嗯合作模式只有无尽合作呀。[UNKNOWN] 那无尽合作就打到一半然后退呗。[UNKNOWN] 说不定我们无尽不了呢啊哈好不好。[UNKNOWN] 我的CP零。[UNKNOWN] 你可以我的CP六十六十。[UNKNOWN] 你咋会六十。[UNKNOWN] 不要想 谁的CP是零呢  (💬 KUSA(x10) / 还有厮杀 / 我只看到塞，友谊在哪 / 要踩头了吗 / 哭哭)
+[8m] 🔥 [UNKNOWN] 唉为什么会有十。[UNKNOWN] 这个啊什么会有CP啊。[UNKNOWN] 因为昨天我们偷恋的时候给的。[UNKNOWN] 你还记得你还记得。[UNKNOWN] 我们俩输了之候是CP是零吗。[UNKNOWN] 是啊我说没总PP了。[UNKNOWN] 哎呀你这这个笑点在。[UNKNOWN] 啊你别管总之赢了  (💬 KUSA(x8) / 谁的CP / CP说是 / cp是0那轴就是1了 / 轴1！)
+[8m] 🔥 [UNKNOWN] 我我昨天说这里面的那个金point。[UNKNOWN] point point。[UNKNOWN] 对对应该是coin point吧。[UNKNOWN] 不是好的好的。[UNKNOWN] 来再来一遍。[UNKNOWN] 再说一遍。[UNKNOWN] 小胖point point好。[UNKNOWN] 学会了吗  (💬 输😭 / 只有无尽模式吗 / coin piont / KUSA / 还有道具赛)
+[9m] 🔥 [UNKNOWN] 大家嗯。[UNKNOWN] 我为了保证公屏。[UNKNOWN] 我在开播之前。[UNKNOWN] 我已经向所有人都透露了。[UNKNOWN] 我会使用尺子嗯。[UNKNOWN] 我。[UNKNOWN] 我昨天以为他是在开玩笑。[UNKNOWN] 结果他说他真的拿不是我。[UNKNOWN] 我昨天就跟敏敏说  (💬 输😭 / 只有无尽模式吗 / coin piont / KUSA / 还有道具赛)
+[9m] 🔥 [UNKNOWN] 敏敏说一直哎呦。[UNKNOWN] 怎么弄不准啊。[UNKNOWN] 我说我教就很难就是很难啊。[UNKNOWN] 开呀我不用开。[UNKNOWN] 我一直没开啊。[UNKNOWN] 一点对准你钩子的。[UNKNOWN] 那个上面的那个圆圈。[UNKNOWN] 然后另外一点对准钻石这样。[UNKNOWN] 这样你那个钩子不是有一个线吗  (💬 嚯嚯嚯还准备了道具哒 / 床铺 / 为了公平和所有人都说自己要作弊是吧！ / 磁盘 / 还要尺子📐)
+[10m] 🔥 [UNKNOWN] 当角度一致的时候你立刻出钩。[UNKNOWN] 知道吗。[UNKNOWN] 你你今天睡醒之后。[UNKNOWN] 不会觉得左手酸吗。[UNKNOWN] 手是有点短了。[UNKNOWN] 但是也不是每一次都用这招的。[UNKNOWN] 要绝杀时刻。[UNKNOWN] 就是那种被逼到绝境的。[UNKNOWN] 才会使用八g八g开外挂  (💬 KUSA(x6) / 还有个位置，顺手拉个其他同事 / 好功利啊，真要打生打死了 / 问号 / pako别说了，要是开挂都赢不了)
+[10m] 🔥 [UNKNOWN] 开物理外挂。[UNKNOWN] 我我说了不算开了。[UNKNOWN] 大大方方开。[UNKNOWN] 然后大大方方的那。[UNKNOWN] 外挂还是外观进去那边。[UNKNOWN] 那反正大大方方的哦。[UNKNOWN] 确实啊但是小胖是昨天和大方。[UNKNOWN] 你把五五开所以你开了。[UNKNOWN] 你把五五开我  (💬 KUSA(x5) / 绝境pkpk / 小开不算开 / 要是开挂还赢不了岂不是很没面子 / 想起来用放大镜打枪当倍镜的)
+[11m] 🔥 [UNKNOWN] 不行了有点有你你有算开了。[UNKNOWN] 我邀请你们的人收到了吗。[UNKNOWN] 哎呦。[UNKNOWN] 难道是我有信吗。[UNKNOWN] 是不是你的问题哦。[UNKNOWN] 我也没收到我退一下。[UNKNOWN] 重新开 Ok。[UNKNOWN] 小周如了。[UNKNOWN] 不是我就是疑问啊  (💬 KUSA(x7) / 还没开始就输了 / 这尺子真帅吧 / 乳帕了 / 不开只能投了)
+[11m] 🔥 [UNKNOWN] 嗯嗯啊但是没有重新填充过。[UNKNOWN] 没有一直开想开是吧。[UNKNOWN] 没有一直看我觉得啊。[UNKNOWN] 偶尔看一下对是开关键局对。[UNKNOWN] 对我还书。[UNKNOWN] 受不了。[UNKNOWN] 嗯嗯。[UNKNOWN] 为什么明明要在小周。[UNKNOWN] 过生日的时候给他打这么多钱  (💬 KUSA(x13) / 急眼了开一些 / 五之不武 / 被打急了就开转是吧 / 但是米米上早了抽不了天选之旅)
+[12m] 🔥 [UNKNOWN] 为什么你不能死板。[UNKNOWN] 里偷偷跟小刘在一起。[UNKNOWN] 哦我我在抽那个东西。[UNKNOWN] 你为什么不能在榜一的位置让给我。[UNKNOWN] 你明显到不了榜一啊。[UNKNOWN] 我没没通没没通信号啊。[UNKNOWN] 你可以私下里请小周吃饭。[UNKNOWN] 但是我不行  (💬 KUSA(x13) / 但是米米上早了抽不了天选之旅 / 抽了么 / 轴竞了 / 一种宣传活动)
+[12m] 🔥 [UNKNOWN] 进来了你。[UNKNOWN] 哦收不到了。[UNKNOWN] 嗯你可以私下给我的支付宝汇款。[UNKNOWN] 进来了不打打点。[UNKNOWN] 好的那就无尽合作。[UNKNOWN] 先试试看其他东西。[UNKNOWN] 我们都不开先关看一下。[UNKNOWN] 熟悉一下规则。[UNKNOWN] ok休闲模式 Ok没问ok  (💬 KUSA(x9) / 霸气旅人 / 米米还请了蛋糕呢 / 小帕还惦记着呢 / 真可以吗)
+[13m] ▫️ [UNKNOWN] 进进来Yes。[UNKNOWN] 好融了a pex可能。[UNKNOWN] 选择你的捍卫者部落特森格尔了。[UNKNOWN] 哪个是我我在哪。[UNKNOWN] 我在中间。[UNKNOWN] 哎呀。[UNKNOWN] 好难手快全拿了。[UNKNOWN] 九块钱呢。[UNKNOWN] 但是我们是合作  (💬 KUSA(x6) / 冷场了帕 / 经典对不上频率 / 了解你的矿老头 / 轴居然玩过apex)
+[13m] 🔥 [UNKNOWN] 哎是其实哦没事。[UNKNOWN] 哎呀他说呢可惜。[UNKNOWN] 但是就算是合作模式。[UNKNOWN] 也有对内logs呀。[UNKNOWN] 哦有个什么那个DPS排名是什么。[UNKNOWN] 你打魔兽的是太坏了。[UNKNOWN] 这个石头这个婴幼完了有什么用啊。[UNKNOWN] 嗯不知道啊  (💬 KUSA(x9) / 太捞了宝宝 / 虚惊一场 / 偷看 / 虚惊)
+[14m] 🔥 [UNKNOWN] 哎呀这没有娜娜。[UNKNOWN] 石头还是挺值钱的。[UNKNOWN] 哎呦。[UNKNOWN] 嗯唱你第p次是啊。[UNKNOWN] 给弟们比夜长啊。[UNKNOWN] 哎呀我操哎呦。[UNKNOWN] 好好掉光。[UNKNOWN] 哦哎呀。[UNKNOWN] 那我们们是合合作模式啊。[UNKNOWN] 小帕没有的你看我拿都一定来了  (💬 KUSA(x11) / 好激烈的竞争 / 预判啊主播预判 / 有点捞 / 别查我dps)
+[14m] 🔥 [UNKNOWN] 哎不知道钻什的没没拿拿到。[UNKNOWN] 哎是我只想试试。[UNKNOWN] 哎不怕的为什么是紫色的线。[UNKNOWN] 你还想买。[UNKNOWN] 我没有想挑你的。[UNKNOWN] 这个只是巧合而已。[UNKNOWN] 哎没有抛光器。[UNKNOWN] 不是紫色是因为我。[UNKNOWN] 我买皮肤的这好贵啊不要了  (💬 KUSA(x12) / 主播夹菜只夹自己面前的 / 好马 / 看笑了 / 查查你的？)
+[15m] 🔥 [UNKNOWN] 钻石抛光器六十五块。[UNKNOWN] 太贵了。[UNKNOWN] 算了是的居心叵测。[UNKNOWN] 我没有开我没有开尺子。[UNKNOWN] 没有开挂。[UNKNOWN] 哎哎我只是你欢开尺子。[UNKNOWN] 哎就是那个小鬼他会偷东西吗。[UNKNOWN] 哦然后那个紫色的是坏主对。[UNKNOWN] 紫色的是坏的  (💬 KUSA(x15) / 三位数的区啊 / 好多宝石 / 精灵扫码了 / 刚刚你手速快可以抢的)
+[15m] 🔥 [UNKNOWN] 哎呀哎呀哎呀自己说的了。[UNKNOWN] 哎呀自己说的嗯。[UNKNOWN] 你抓他的话会被会被哎被话音刚落。[UNKNOWN] 子爹笑笑的就像小球。[UNKNOWN] 他拿的是我们的钱啊哦。[UNKNOWN] 小手伸到你们钱包里了。[UNKNOWN] 哎呀。[UNKNOWN] 哎呦这是哎这个也是坏的  (💬 KUSA(x19) / 精灵扫码了 / 刚刚你手速快可以抢的 / 紫色的猪 / 周一灯)
+[15m] 🔥 [UNKNOWN] 这是什么。[UNKNOWN] 嗯。[UNKNOWN] 这是什么。[UNKNOWN] 延食空间。[UNKNOWN] 哎给哎呀看上去不好意思。[UNKNOWN] 不是不是我的。[UNKNOWN] 眼里只有那个钻石没有看到。[UNKNOWN] 你哎呀哎呀。[UNKNOWN] 这个这个你看w火箭要一直掉。[UNKNOWN] 延迟太高了  (💬 KUSA(x14) / 爱心 / 某种意义上来说主播挺准的 / 排名时候各算各的，损失均摊 / 主播三块大石头了)
+[16m] 🔥 [UNKNOWN] 很烦。[UNKNOWN] 你看我不学吗。[UNKNOWN] 你还记得玩那个黎明杀鸡的时候。[UNKNOWN] 那个徒步颜值极高。[UNKNOWN] 然后被说毒逼算了。[UNKNOWN] 送人就这种哎呀。[UNKNOWN] 哦。[UNKNOWN] 我昨天说我说抓石头的那个声音。[UNKNOWN] 更像是抓到猪的声音  (💬 KUSA(x5) / 擦弹大王 / 要不轴外卖买个尺子吧 / 主播捕捉空气的实力也很高啊 / 盒那个圈重合再点)
+[16m] 🔥 [UNKNOWN] 唉生物钟按的那个声音。[UNKNOWN] 少年的声音你。[UNKNOWN] 怀表了我的声音。[UNKNOWN] 买什么呃能不能给你打掉了啊。[UNKNOWN] 不能你刚才已经打掉了。[UNKNOWN] 这里没有好人。[UNKNOWN] 这里没有好人。[UNKNOWN] 然后就斗出等一下我的。[UNKNOWN] Ok ok ok ok你拿我冰冻箱呗  (💬 KUSA(x4) / 四块大石头 / 你找米帕语音教你吧 / 卡住！ / 主播高松灯说)
+[17m] ▫️ [UNKNOWN] 三十六。[UNKNOWN] 我这个不好说呃。[UNKNOWN] 你有一竹篮。[UNKNOWN] 我觉得我长的我这里还行啊。[UNKNOWN] 是吗。[UNKNOWN] 我真的没有用。[UNKNOWN] 我真的你的眼睛就是齿。[UNKNOWN] 对呀我眼睛就是吃我去。[UNKNOWN] 我的鼠标往这一放  (💬 KUSA(x4) / 不花团队的钱，这也太无私了 / 被石头堵死了 / 流汗 / 这次给你爽到了钻石都在你面前)
+[18m] 🔥 [UNKNOWN] 不是打这个。[UNKNOWN] 啊嗯玩具衬子问一下我去。[UNKNOWN] 呃差点。[UNKNOWN] 差点差点黑的。[UNKNOWN] 我没赌我不十个。[UNKNOWN] 你昨天晚上你想要这个吗。[UNKNOWN] 你昨天到你疯狂的。[UNKNOWN] 呀哎这个哎这怎么精准了。[UNKNOWN] 嗯我偷东西的时候  (💬 开自瞄了 / 还有主播最喜欢的读博 / 主播看似很区，实际上是装的，只有最后一名才能得到米米得安慰有没有懂的 / 你的眼睛上戴了个尺 / 这个钩子颜色应该是区分队友的吧）)
+[19m] 🔥 [UNKNOWN] 你就说我怎么你干了。[UNKNOWN] 人这里没有好人这么傻。[UNKNOWN] 哎呀这里没有好人。[UNKNOWN] 哎呀这。[UNKNOWN] 这这什什么为什么我也干了。[UNKNOWN] 这里没有好人嗯。[UNKNOWN] 难了糟了好菜。[UNKNOWN] 呃我为什么老是能真人。[UNKNOWN] 在一堆好东西当中拿一个垃圾呢  (💬 KUSA(x11) / 小轴❤️石头 / 收集矿石中 / 怎么全是石头 / 流汗)
+[19m] 🔥 [UNKNOWN] 不知道不能可能命不好吧。[UNKNOWN] 不是。[UNKNOWN] 哎差点哎呀没捉到。[UNKNOWN] 我要成这个。[UNKNOWN] 很好猪。[UNKNOWN] 刚刚这很卡。[UNKNOWN] 啊这个有用吗啊。[UNKNOWN] 是不好意思啊。[UNKNOWN] 哎看着确实不像什么好东西。[UNKNOWN] 这是啥我们仨真厉害  (💬 KUSA(x16) / 小轴❤️石头 / -300 / 不只能拿垃圾 还能拿空气 / 蝙蝠爱好者)
+[20m] 🔥 [UNKNOWN] 完了是。[UNKNOWN] 这不赢我才真厉害。[UNKNOWN] 够不着了够不着了。[UNKNOWN] 啊。[UNKNOWN] 嗯嗯easy。[UNKNOWN] 别馋我第一批再笑。[UNKNOWN] 这个 没开。[UNKNOWN] 我去。[UNKNOWN] 说了一次用尺子就成污点艺人了。[UNKNOWN] 孔此之后干什么都要被说开  (💬 KUSA(x12) / -300(x3) / 偷看 / 轴轴区区的 / 喜猪妹小轴)
+[20m] 🔥 [UNKNOWN] 抓石头达人我想抓那个优惠券。[UNKNOWN] ok。[UNKNOWN] 钻石局抓石头达人。[UNKNOWN] 哎呦我呀。[UNKNOWN] 你妈妈的。[UNKNOWN] 海神妈妈呢。[UNKNOWN] 妈妈的。[UNKNOWN] 唉上面有个猪推的钻石唉。[UNKNOWN] 哦。[UNKNOWN] 小周那个钻石看你的了  (💬 KUSA(x8) / 原创表情 / 你给我回来 / 爱心 / -300)
+[21m] 🔥 [UNKNOWN] 没有。[UNKNOWN] 清了够不着了。[UNKNOWN] 我帮你把石头都清了。[UNKNOWN] 哦够不着了没办办法。[UNKNOWN] 够不是。[UNKNOWN] 势力剑他来拿吗。[UNKNOWN] 什么钻石猪那边的小猪那边。[UNKNOWN] 四个钻石石。[UNKNOWN] 你拿呗。[UNKNOWN] 嗯妈呀  (💬 KUSA(x4) / 悄咪咪-300 / 没中！ / 按q看看道具什么效果 / 怎麼抓老鼠)
+[21m] ▫️ [UNKNOWN] 我这个也没拿到。[UNKNOWN] 新的东西能收的更快。[UNKNOWN] 哦这声线块好像。[UNKNOWN] 也可以啊可以啊。[UNKNOWN] 唉无人选我我换的。[UNKNOWN] 因为他是简易。[UNKNOWN] 嗯啊还好吧。[UNKNOWN] 双刃。[UNKNOWN] 这个要买这个。[UNKNOWN] 不要不要了  (💬 小轴❤鼠姐 / 中奖概率倍儿高，奖品也嘛倍儿好 / 爱心 / 捕获一些空气 / 还有三选一)
+[22m] 🔥 [UNKNOWN] 不要了。[UNKNOWN] 哼叫地主不要。[UNKNOWN] 哎好快呀。[UNKNOWN] 就是他我买的第一件商品免费。[UNKNOWN] 算了没抓到。[UNKNOWN] 被紫色的厨挡抢走。[UNKNOWN] 我们三个就扣刺我们仨真厉害。[UNKNOWN] 在这里面疯狂掏。[UNKNOWN] 可以推退哦厉害哈哈  (💬 KUSA(x3) / 喜欢 / 哼！ / 为什么小轴这这么多石头 / 抓钻石鼹鼠呢)
+[23m] 🔥 [UNKNOWN] 我联系两下。[UNKNOWN] 善良的小猪。[UNKNOWN] 想让小猪清除前面的石头障碍。[UNKNOWN] 哦啊。[UNKNOWN] 说什么怎么还扣我钱。[UNKNOWN] 二号只有我没有啊。[UNKNOWN] 只有我不是租客。[UNKNOWN] 退回本金。[UNKNOWN] 没钱了。[UNKNOWN] 你嗯  (💬 KUSA(x5) / 我們軸芯在外面好沒面子 / 轴轴老了好心酸 / 哦右下角那个猪肯定很值钱 / [花])
+[24m] 🔥 [UNKNOWN] 的就是破坏掉的嗯。[UNKNOWN] 哦这个紫色猪是坏了。[UNKNOWN] 是破的对对猪能戳死吗。[UNKNOWN] 戳死我接得我去视觉的来了。[UNKNOWN] 哎呀哎呀。[UNKNOWN] 好多猪啊哎呀。[UNKNOWN] 唉哎呀骷髅还有牵挂。[UNKNOWN] 只旁听声和轴心吗。[UNKNOWN] 哦猪不会死  (💬 KUSA(x6) / 开了(x3) / 有辅助瞄准舒服了 / 使劲摇啊主包 / 炸了)
+[24m] 🔥 [UNKNOWN] 谁就谁烂倒不知道。[UNKNOWN] 哦这个不知道是大嘴鱼的声音。[UNKNOWN] 哎呀你抽不到。[UNKNOWN] 他吓死我了。[UNKNOWN] 哎我说了。[UNKNOWN] 迷你也开了大嘴一笑话怎么了。[UNKNOWN] 这不是你的经典笑话吗。[UNKNOWN] 是的是的真的。[UNKNOWN] 对看来这都是开了呀  (💬 KUSA(x3) / 紫的是坏的 / 为什么我是轴考子 / 骗弹幕来了 / 怎么抓骨头抓这么准)
+[25m] 🔥 [UNKNOWN] 我觉得他们都在简单好。[UNKNOWN] 快抓抓住屁股。[UNKNOWN] 哎呀没戳到这个猪。[UNKNOWN] 想出一下TNT。[UNKNOWN] 嗯这个不买。[UNKNOWN] 这个只要三十块。[UNKNOWN] 哎哎我想哎呀。[UNKNOWN] 那个只要四十五块哎。[UNKNOWN] 嗯这这吧吧  (💬 KUSA(x5) / 嘟嘟 / 没关没关 / 这把赚不少 / 抢！)
+[25m] 🔥 [UNKNOWN] 嗯这就怎么我听不懂中文还买吗。[UNKNOWN] 结束快真像小帕了。[UNKNOWN] 死于谁知道呢。[UNKNOWN] 我起来看loks。[UNKNOWN] 还真是。[UNKNOWN] 你手伸的哎呦。[UNKNOWN] 吓死我了。[UNKNOWN] 我差点碰到那个TNT。[UNKNOWN] 你不你能不能就是抓你那边人  (💬 KUSA(x9) / [轴伊Joi收藏集动态表情包_爆](x3) / 好心酸…… / 30那個有用 / 轴芯好没面子)
+[26m] 🔥 [UNKNOWN] 他先走到这边呢。[UNKNOWN] 你是要走什么。[UNKNOWN] 你的手也不在也不爱我。[UNKNOWN] 我也不知道边呢你。[UNKNOWN] 生我的我生你的爱。[UNKNOWN] 你小终你。[UNKNOWN] 啊是吗。[UNKNOWN] 没事没事没事合作。[UNKNOWN] 我是合作模的。[UNKNOWN] 生意干了爆了爆了  (💬 KUSA(x8) / [轴伊Joi收藏集动态表情包_爆](x3) / 可以防止主播抓到石頭 / 她俩把你面前的菜夹光了 / 强强?)
+[26m] 🔥 [UNKNOWN] 嗯爆了爆了。[UNKNOWN] 哎呀没爆到。[UNKNOWN] 哎呀我这自带。[UNKNOWN] 我这自带秒针没有紫色的。[UNKNOWN] 我就是摸了两下。[UNKNOWN] 我没开。[UNKNOWN] 我我开我不是游戏游戏就比较开。[UNKNOWN] 了完了这抓不到我游戏助播这么远。[UNKNOWN] 我抓到了  (💬 KUSA(x3) / 殴打一些炸弹 / UDK美声 / [轴伊Joi收藏集动态表情包_爆] / 三条区)
+[27m] 🔥 [UNKNOWN] 你真厉害啊。[UNKNOWN] 呃因为我我因为我开。[UNKNOWN] 哎你真开了吗。[UNKNOWN] 我有那个自带的那个。[UNKNOWN] 什么激光什么的东西哦。[UNKNOWN] 唉哎差一点哎。[UNKNOWN] 这可以这可以。[UNKNOWN] 首歌是你听从我的歌。[UNKNOWN] 那就样说的挺好的  (💬 这么准 / 有点陌生了 / 一把暴富 / 这把很准啊 / 这俩宝石抓的真帅吧)
+[27m] 🔥 [UNKNOWN] 我觉得。[UNKNOWN] 咋了。[UNKNOWN] 真坏。[UNKNOWN] 哎呀。[UNKNOWN] 我抓小卓那边了。[UNKNOWN] 小卓都不抓他那边的。[UNKNOWN] 谢谢你。[UNKNOWN] 哎呀对是对谢谢你。[UNKNOWN] 把我抱了在干什么啊。[UNKNOWN] 书。[UNKNOWN] 这关是奖励瓜游戏  (💬 KUSA(x6) / [轴伊Joi收藏集动态表情包_爆] / 用尺子了 / [UPOWER_61639371_两眼一亮] / 哭哭)
+[28m] 🔥 [UNKNOWN] 是的。[UNKNOWN] 整关是奖励瓜啊。[UNKNOWN] 也行也行抓不着。[UNKNOWN] 唉还差一点。[UNKNOWN] 抓这个抓这个抓这个。[UNKNOWN] 抓这个抓这个抓这个抓这个抓抓猪。[UNKNOWN] 抓抓猪没抓到。[UNKNOWN] 哎呀没抓到。[UNKNOWN] 啊听听到。[UNKNOWN] 但是也还好这边没什么东西啊  (💬 KUSA(x7) / 这都能空？ / 好准 / 加油加油 / 轴轴老了)
+[28m] 🔥 [UNKNOWN] 抓。[UNKNOWN] 不到啊抓不到啊。[UNKNOWN] 我们我们还死。[UNKNOWN] 我们想法不玩了看啊。[UNKNOWN] 那我们啊。[UNKNOWN] 什么什什么什么么退还是退还。[UNKNOWN] 因为他是三个金。[UNKNOWN] 所以就要抽那个奖了。[UNKNOWN] 哦金球大满贯十块变一百  (💬 KUSA / 精准捕获一些空气（） / 你已经钻这四次了 / 最底下确实难 / 小轴老了)
+[29m] 🔥 [UNKNOWN] 那一百拿进去。[UNKNOWN] 我吃毒狗来了。[UNKNOWN] 硬币又完了。[UNKNOWN] 哎呀。[UNKNOWN] 什么唉唉不是陈说人在干嘛。[UNKNOWN] 哇保险箱会有什么。[UNKNOWN] 有有十钱钱便宜。[UNKNOWN] 他把我们的那个金矿砸了。[UNKNOWN] 哦这个这个这个这个这个哎算了  (💬 KUSA / #查询轴伊桌椅状态 / 奖品也嘛倍儿好 / 买了个最贵的 / 捨得買道具了)
+[30m] 🔥 [UNKNOWN] 他已经在他已经空了。[UNKNOWN] 他能不能把他的他。[UNKNOWN] 那个偷了的东西吐出来啊。[UNKNOWN] 我也想知道。[UNKNOWN] 这个亮的地方是啥。[UNKNOWN] 不知道哎。[UNKNOWN] 多少个牛的牛的。[UNKNOWN] 好像是在黑暗的地方。[UNKNOWN] 会有更  (💬 喜欢 / 你这样就别说兄弟骂你区了 / 虐轴区你复兴吧 / 现在谁还往保险箱里放钱 / 我真急了)
+[31m] 🔥 [UNKNOWN] 钩子会更慢哦。[UNKNOWN] 这样吗。[UNKNOWN] 哦哦是好像是在那个地方。[UNKNOWN] 我站慢一点。[UNKNOWN] 是的有观察的。[UNKNOWN] 哇哦哇哦怕选择这个什么赌神像。[UNKNOWN] 像那个不要赌。[UNKNOWN] 我们偶尔还是要这个小地主吧。[UNKNOWN] 嗯哼  (💬 这么准 / 这也能抓到猪 / 我考 / 加速区 / 轻松考住)
+[31m] 🔥 [UNKNOWN] 养个小宠物。[UNKNOWN] 嗯要多认真的对抗啊。[UNKNOWN] 好像这个猪它不让我下去。[UNKNOWN] 它迟早也会去你那里。[UNKNOWN] 哎呀。[UNKNOWN] 我也也爱。[UNKNOWN] 烦死了。[UNKNOWN] 哎呦我天你这么轻也能穿。[UNKNOWN] 唉可以啊我去。[UNKNOWN] 你这都抓到了  (💬 轻松考住 / 从直播开始就已经在对抗了 / 主播开始商务挖矿了，道具一个不抢 / 買冷凍可以凍鼴鼠 / 什么时候开始1v1v1)
+[32m] 🔥 [UNKNOWN] 我开了吧。[UNKNOWN] 你开了吗。[UNKNOWN] 我没开呀。[UNKNOWN] 你开房子又要开了。[UNKNOWN] 我我感叹一下我说我开的呗。[UNKNOWN] 自夸自夸是你我去。[UNKNOWN] 好远哦。[UNKNOWN] 嗯嗯感觉真没开吗。[UNKNOWN] 准的你应该真没开是的  (💬 KUSA(x3) / 搞笑哦 / 哪能 / 区...区...区...区... / 难崩)
+[33m] 🔥 [UNKNOWN] 家族模式是要自需要自己开的。[UNKNOWN] 哎真要换吗。[UNKNOWN] 我好感觉有点尴尬唉。[UNKNOWN] 就这样。[UNKNOWN] ok嗯。[UNKNOWN] 没用尺子的  (💬 KUSA / 可惜时间到了 / 再来三秒就抓到了 / 偷看 / 開了)
+[34m] 🔥 [UNKNOWN] 反正就是变了个颜色。[UNKNOWN] 是的会变过颜颜色哦。[UNKNOWN] 哦唱一这这个球干嘛嘛的嗯。[UNKNOWN] 那个是金币那个是赌博用的哦。[UNKNOWN] 哦用。[UNKNOWN] 小周不要赌博哎呀。[UNKNOWN] 没毒是开。[UNKNOWN] 的是毒能你能能躲。[UNKNOWN] 只有你我要赌一个小招  (💬 KUSA(x6) / 大赢！(x3) / 你让我感到陌生 / 真要竞争可以开局先夹别人面前的菜 / 金矿的钱也会翻倍吧)
+[34m] 🔥 [UNKNOWN] 大招为招要。[UNKNOWN] 哎呦我为什么要赌博。[UNKNOWN] 真的那个是什么都没有。[UNKNOWN] 但是你有一次心路里会轮换。[UNKNOWN] 是抽我什么都没有的时意吗。[UNKNOWN] 舒服啊。[UNKNOWN] 那我还要红他。[UNKNOWN] 我就赌最便宜的那个没有硬币。[UNKNOWN] 读不了哦很好  (💬 KUSA(x5) / 大赢！(x3) / 老实挖矿很无聊吧 / 初中生不要读博 / 哇哦)
+[35m] 🔥 [UNKNOWN] 嗯一个十块然后呢。[UNKNOWN] 然后没来哦 So小猪赢了个大爷。[UNKNOWN] 哎是的呢。[UNKNOWN] 一好了不要了怀表。[UNKNOWN] 不要了。[UNKNOWN] 不要活怀好了。[UNKNOWN] 感谢赌博天才。[UNKNOWN] 唉抓那个地精抓那个地精。[UNKNOWN] 抓了  (💬 老实挖矿很无聊吧 / 老实赚钱很辛苦吧 / 赚好多 / 大赢 / 爱心)
+[35m] 🔥 [UNKNOWN] 我我也抓了一个。[UNKNOWN] 但是下面的实在是有点难抓抓。[UNKNOWN] 最下面的。[UNKNOWN] 嗯。[UNKNOWN] 他要给我们讲冲往这里走 是的。[UNKNOWN] 这关应该是惩罚官啊。[UNKNOWN] 惩罚关。[UNKNOWN] 小心不要哎呦。[UNKNOWN] 不要弄到那个紫色的了 Ok  (💬 KUSA(x5) / 开大了可以 / 东西好少 / 捕捉一些空气 / 怎么全空)
+[36m] 🔥 [UNKNOWN] 我感觉是就看紫色的。[UNKNOWN] 我就好像我的线也有诅咒一样。[UNKNOWN] 确实。[UNKNOWN] 是诅咒之哎呀呀啊啊扎了抓不到。[UNKNOWN] 哎呀。[UNKNOWN] 我我们老老实实都没一个赚钱。[UNKNOWN] 好像没什么东西了。[UNKNOWN] 还有一个骨头还有骨。[UNKNOWN] 还还有一个那边  (💬 KUSA(x12) / 捕捉一些空气 / 怎么全空 / 曲曲曲曲曲 / 捕鱼达人)
+[36m] 🔥 [UNKNOWN] 拿不到。[UNKNOWN] 哎呦我尺子没用。[UNKNOWN] 我尺子没用啊等一下。[UNKNOWN] 我现在还要等一下。[UNKNOWN] 等一下我太太远了。[UNKNOWN] 我那个这个尺子不够长。[UNKNOWN] 唉好好啊那个哎呦。[UNKNOWN] 那个画面太大了。[UNKNOWN] 我那个尺子只能弄一半  (💬 KUSA(x8) / 捕鱼达人 / 喜欢 / 还好国内不让持枪 / 抓取空气中)
+[36m] 🔥 [UNKNOWN] 嗯要这个吧哎呦四十张。[UNKNOWN] 哎呀感觉屁股上拿歪了很重要。[UNKNOWN] 花四百块这是干嘛用的。[UNKNOWN] 我只想拿炸药是是这个全都沙发。[UNKNOWN] 但我们是通用的。[UNKNOWN] 好的哦合作模式了。[UNKNOWN] 嘿嘿。[UNKNOWN] 冷冻箱是个玩意儿吗  (💬 KUSA(x8) / 加入一些游戏，选择一个人物，捕捉一些空气 / 可以凍住鼴鼠 / 控队友的 / 主播好区)
+[37m] 🔥 [UNKNOWN] 哦哎我我整到了激光瞄准线。[UNKNOWN] 这冷冻箱也是通用的。[UNKNOWN] 找死吧。[UNKNOWN] 你哎我帮你我帮你。[UNKNOWN] 这个歌曲宝贝儿啊。[UNKNOWN] 只喜欢哪个宝贝儿。[UNKNOWN] 哈吃去了钻石宝爸。[UNKNOWN] 哎呦哎呦。[UNKNOWN] 哎  (💬 KUSA(x5) / 是不是可以冻他们 / 你按一下Q就知道了 / 按个Q试试 / 感觉她俩完全没在回答你的问题)
+[37m] 🔥 [UNKNOWN] 想拽猪的啊。[UNKNOWN] 唉唉这个碎片什么时候出来的。[UNKNOWN] 过了。[UNKNOWN] 哎哼。[UNKNOWN] 抓一个上来。[UNKNOWN] 帕和他和蓝色的那个。[UNKNOWN] 是不是不是我要解释一下。[UNKNOWN] 你揍你会会给你下一个借账。[UNKNOWN] 行。[UNKNOWN] 我们合作模式用一用  (💬 KUSA(x7) / 转好快 / 抓猪大师 / 原创表情 / 这都有猪抓到)
+[38m] ▫️ [UNKNOWN] 还真是我那我买最贵的。[UNKNOWN] 哦你重来其实会那才是最贵的  (💬 KUSA / 这么多 / 感覺凍住 / 这一排精灵 / 这还抓个啥都没了)
+[40m] ▫️ [UNKNOWN] 啊唉选什么电和声纳观看的。[UNKNOWN] 反正最后一个可以吧可以啊行啊。[UNKNOWN] 因为它是金色的。[UNKNOWN] 嗯这比较禁油。[UNKNOWN] 嗯我要赌一百块。[UNKNOWN] 你好  (💬 呜呜 / KUSA / 哭哭 / 好快的抢 / 谦让)
+[42m] 🔥 [UNKNOWN] 我不是故意的。[UNKNOWN] 只是就刚好在那里。[UNKNOWN] 看我嗯抓点石头。[UNKNOWN] 我这里全是紫的。[UNKNOWN] 哎呦我哇这个有点这个有点耐。[UNKNOWN] 抓你走开差一点。[UNKNOWN] 又剩最后一秒勾上这个紫色的东西。[UNKNOWN] 哇。[UNKNOWN] 你要吗  (💬 KUSA(x7) / 你们仨把日子过好比什么都重要 / 哇这一抓好 / “小帕贵妃没有针对我～陛下你可千万不要休了她啊～” / 喜欢)
+[42m] ▫️ [UNKNOWN] 这个是只有圈子里面的能抓到。[UNKNOWN] 他摸边儿了可能。[UNKNOWN] 等一下有点不习惯。[UNKNOWN] 哎还好。[UNKNOWN] 我知道这这行哎哦。[UNKNOWN] 小作业干了吗。[UNKNOWN] 他就叫我想发了。[UNKNOWN] 他就叫了啊。[UNKNOWN] 那肯定是不想新的呀  (💬 KUSA(x4) / 喜欢 / 抓这么好 / 帅拿宝石 / 你好牛啊利用圈子特性穿了一个钻石)
+[43m] 🔥 [UNKNOWN] 是哎无语了。[UNKNOWN] 无语了怎么了。[UNKNOWN] 哎呀这是张标牌。[UNKNOWN] 啊不是学你的吗。[UNKNOWN] 你的你都说你每次都是不小心。[UNKNOWN] 的那人家肯定也是不小心的呀。[UNKNOWN] 新的吗。[UNKNOWN] 你是不小心点这里没东西了。[UNKNOWN] 都谁和你的石头啊  (💬 KUSA(x6) / 还有护妻 / 拉偏架！ / 这圈里面好空啊 / 帕又输)
+[43m] 🔥 [UNKNOWN] 你是不是太不小心了。[UNKNOWN] 我真服了鼹鼠驼宝。[UNKNOWN] 这个好像不用换。[UNKNOWN] 不要嗯都还可以。[UNKNOWN] 好贵的有好多好贵的东西啊。[UNKNOWN] 怀表怎么每次都这么贵呀。[UNKNOWN] 九块钱抓九块钱抓立刻出钩。[UNKNOWN] 唉。[UNKNOWN] 先抓说管了这呢说  (💬 KUSA(x4) / 还有护妻环节 / 好多金子 / 还行抢了一个 / 聊天流)
+[44m] 🔥 [UNKNOWN] 管的算。[UNKNOWN] 啊唉哎不小心的。[UNKNOWN] 怎么一抓起来就发狠的问题了。[UNKNOWN] 哎呦哎哦可以可以。[UNKNOWN] 我要抓这个。[UNKNOWN] 你看嗯。[UNKNOWN] 也行嗯。[UNKNOWN] 还有那个猪。[UNKNOWN] 唉我我瞄他猪这个抓的这个哎呀  (💬 KUSA / 管他这那 / 主播准起来了啊 / 好抓钻石鼹鼠 / 抓鼹鼠高手)
+[45m] 🔥 [UNKNOWN] 撑死的ok完美了。[UNKNOWN] A哦呀你不干净啊这里。[UNKNOWN] 好干净哦差一点差一点。[UNKNOWN] 哎呦也差一点。[UNKNOWN] 这不这不算吗。[UNKNOWN] 哦这可以哎哦。[UNKNOWN] 嗯。[UNKNOWN] 还差一点。[UNKNOWN] 哎哎呀好难哪好难瞄啊  (💬 骷髅头也不赖 / 我们仨 / 诶？哦——（+400） / 咋这样 / KUSA)
+[46m] 🔥 [UNKNOWN] 好难。[UNKNOWN] 哎呀我是想你在这个。[UNKNOWN] 缝儿里抓到哎呀哎呀哎呀。[UNKNOWN] nine嗯哎呀。[UNKNOWN] 我嗯嗯太难了。[UNKNOWN] 速度猪哇他说可以可以可以。[UNKNOWN] 没有哈。[UNKNOWN] 哎呀不是你为什么这么高的分。[UNKNOWN] 那合作了大家一起赚钱  (💬 KUSA(x3) / 一片哎呀 / 四大皆空 / 好多空气 / 哭哭)
+[47m] ▫️ [UNKNOWN] 那个圈儿不知道。[UNKNOWN] 那个圈里面的东西。[UNKNOWN] 好像是吧ok。[UNKNOWN] 你也拿不到他还是我的可恶。[UNKNOWN] 真实了了。[UNKNOWN] 我就无所谓。[UNKNOWN] 为什么差距越来越大了  (💬 喜欢 / KUSA / 偷看 / 判定范围1.5到舒适区了 / 爱心)
+[51m] ▫️ [UNKNOWN] 就是这个这个激光是吗。[UNKNOWN] 哎呀怎么这么快呀。[UNKNOWN] 因为我们有那个buff。[UNKNOWN] 就是就是收购变快。[UNKNOWN] 但是同时。[UNKNOWN] 甩攻也是赚你 对哎呦。[UNKNOWN] 哎呀不好意思。[UNKNOWN] 你看周舅。[UNKNOWN] 你真的是不是故意杀了我哥  (💬 KUSA(x8) / [轴伊Joi收藏集动态表情包_爆](x6) / 傲娇 / 移动尺子 / 帅轴)
+[51m] 🔥 [UNKNOWN] 他刚刚一言又止了。[UNKNOWN] 他发现不是我炸的之后。[UNKNOWN] 还有我镜子。[UNKNOWN] 拆哼你人甩个快。[UNKNOWN] 我就抓不到你了吗。[UNKNOWN] 嗯啊我不抓不到。[UNKNOWN] 那我觉得能行。[UNKNOWN] 可以这不你哼。[UNKNOWN] 我觉得你不应该出钩的  (💬 傲娇 / KUSA / 你看你坏的 / 怎我是故意的 / [轴伊Joi收藏集表情包_尼嘻嘻])
+[52m] 🔥 [UNKNOWN] 我觉得你如果刚才不出钩。[UNKNOWN] 我就认为你是好人。[UNKNOWN] 那你出钩了。[UNKNOWN] 那我不好说了。[UNKNOWN] 那这个确实是故意的  (💬 偷看 / 买点呢 / 相信！ / 这下扯平了 / 一键清图)
+[53m] ▫️ [UNKNOWN] 吃好的抱蕾。[UNKNOWN] 因为万一。[UNKNOWN] 最后出口的这件事啊。[UNKNOWN] 那确实容易误伤。[UNKNOWN] 奖励官来了你能让让我吗。[UNKNOWN] 让了让怎么让让的让的。[UNKNOWN] 但是还有都没事。[UNKNOWN] 犯罪率高小问题。[UNKNOWN] 哎呦穿沉粉的预口  (💬 这下没有了 / 我要开喷了 / 米米这个id是什么专辑吗 / 是一首歌 / 主播你多喜欢石头)
+[55m] 🔥 [UNKNOWN] 今晚将偷走你的心。[UNKNOWN] 哈哈一会儿我将炸到这边儿啊。[UNKNOWN] 嗯那嗯谢谢你。[UNKNOWN] 哇我起来哎呀。[UNKNOWN] 太帅了啊。[UNKNOWN] 对以这个这个这个。[UNKNOWN] 这个这个这个可以啊。[UNKNOWN] 被抢了试试呗  (💬 主播把障碍都清除了 / 炸弹狂来了 / 喜欢 / 都这么说了还不炸一下 / 好买)
+[56m] ▫️ [UNKNOWN] 耳听八方眼观六路了。[UNKNOWN] 然后他的愿望是。[UNKNOWN] 我想许一万个愿望。[UNKNOWN] 然后下一秒图上是。[UNKNOWN] 好哇好多那个呀。[UNKNOWN] 哎呀。[UNKNOWN] 还有那个还有红圈呢。[UNKNOWN] 是他生气之后就有。[UNKNOWN] 但是还是抓不到  (💬 KUSA(x3) / 相比之下主播连一边开车一边抓钩都有点费劲 / 辅助越来越多了)
+[58m] 🔥 [UNKNOWN] 还是是太快了嗯。[UNKNOWN] 洗到。[UNKNOWN] 想赚少评以上。[UNKNOWN] 自带什么声音。[UNKNOWN] 不知道古代的声音啊。[UNKNOWN] 可能是鼹鼠的声音啊。[UNKNOWN] 音是的。[UNKNOWN] 我觉得差不多吧。[UNKNOWN] 嗯。[UNKNOWN] 反击呀  (💬 KUSA(x7) / 喜欢 / 可爱声音 / 鼹鼠⬇️ / 鼹鼠↓)
+[59m] 🔥 [UNKNOWN] 怎么笑人家。[UNKNOWN] 啊我可以不笑吗。[UNKNOWN] 那我可以不笑。[UNKNOWN] 来紫色的加我的。[UNKNOWN] 小塔。[UNKNOWN] 嗯。[UNKNOWN] 十一块抢到谁打落了。[UNKNOWN] 可以很准。[UNKNOWN] 唉等一下等一下我不要这个。[UNKNOWN] 对你不要这个  (💬 KUSA(x10) / 哈哈哈哈 / 哭哭 / 护妻 / 火药味)
+[59m] 🔥 [UNKNOWN] 不买别乱摸。[UNKNOWN] 灯。[UNKNOWN] 找不到够不着了。[UNKNOWN] 我有的时候我眼睛看下面怎么这样。[UNKNOWN] 这个怎么抢到的。[UNKNOWN] 我有的时候眼睛总是在看。[UNKNOWN] 下面就没有看到上面那个蝙蝠在飞。[UNKNOWN] 然后就一不小心抓到了蝙蝠  (💬 KUSA(x5) / 爱心 / 好气呀 / 好不容易对准一次结果 / 瞄了半天被pkpk拿了)
+[60m] 🔥 [UNKNOWN] 是的。[UNKNOWN] 一害极光先瞄准你给我个翼东西黑。[UNKNOWN] 怕怎么有五个币这么多。[UNKNOWN] 因为我们直播间是禁毒直播间。[UNKNOWN] 应该给一个那个辟邪的那个才猜对。[UNKNOWN] 啊。[UNKNOWN] 他抽到优惠券涨完哦。[UNKNOWN] 是吗。[UNKNOWN] 又不小心抢到成了东西了  (💬 爱心 / 瞄了半天被pkpk拿了 / 惊人五连空 / KUSA / 优先抓好抓的吧)
+[62m] 🔥 [UNKNOWN] 我们把这个留给他吧你看看你啊。[UNKNOWN] 你我就把这个幸运三叶上留给周吧。[UNKNOWN] 你都买了一。[UNKNOWN] 唉是有优惠券是吗。[UNKNOWN] 要要买这个吗。[UNKNOWN] 那不不你你有吗。[UNKNOWN] 可以散出去吗。[UNKNOWN] 不知道好像不行吧是。[UNKNOWN] 嘘  (💬 KUSA(x14) / 优惠券你抓的 / 这么贵啊 / 券被抢走了 / 别留了，主包抓到七千块存档怎么办啊)
+[62m] 🔥 [UNKNOWN] 嗯嗯没事。[UNKNOWN] 能让你消消费吗。[UNKNOWN] 这首游戏到时间暂停了。[UNKNOWN] 拿了好几个负数。[UNKNOWN] 是。[UNKNOWN] 哎这我感觉这好快呀。[UNKNOWN] 看瞄准嗯。[UNKNOWN] 谁打给石头而姨二十块啊。[UNKNOWN] 让让我吗。[UNKNOWN] 没有人  (💬 KUSA(x5) / 優惠券被搶走了 / 哈哈哈哈哈哈哈犹豫到结束 / 我懂了，原来米不让帕抢主播的是为了自己抢 / 按a或者d其实可以控制钩子摇摆速度)
+[63m] 🔥 [UNKNOWN] 嗯。[UNKNOWN] 那你还有两头头。[UNKNOWN] 这样换了简易加双刃换一下呗。[UNKNOWN] 简易加双刃而简一下子摆动。[UNKNOWN] 因为下一关有这个猪。[UNKNOWN] Ok我先不出你可以买了啊。[UNKNOWN] 啊天哪。[UNKNOWN] 看不清了。[UNKNOWN] 我也那个圈是我又减了五百  (💬 KUSA(x5) / 爽诶 / 主播钩子速度怎么这么快)
+[64m] 🔥 [UNKNOWN] 那个圈是里面不能抓哦。[UNKNOWN] 对暂时暂时不让抓。[UNKNOWN] 我觉得这个这个。[UNKNOWN] 动物呃这动物不行啊。[UNKNOWN] 这关卡设设计真的很AI。[UNKNOWN] 啊这四只猪。[UNKNOWN] 四只猪我们三个人。[UNKNOWN] 正好一人一只冷冻箱。[UNKNOWN] 是会让猪停住是吗  (💬 KUSA(x6) / 偷看 / ⭕️是抓不到 / 爽诶 / 减双倍了)
+[65m] 🔥 [UNKNOWN] 要哦好像喜欢什么时候是啊。[UNKNOWN] 要天天哪可以吧。[UNKNOWN] 要不要哎呀可以用。[UNKNOWN] 可以用来三二一打挖住豆。[UNKNOWN] 快点快点抓猪。[UNKNOWN] 抓不动了。[UNKNOWN] 对不对。[UNKNOWN] 你猪走了的话我就抓到了。[UNKNOWN] 看另一只小猪  (💬 KUSA(x5) / 冷冻 / 偷看 / 用一个 / 感觉主播抓移动靶比固定靶厉害)
+[66m] ▫️ [UNKNOWN] 是吗。[UNKNOWN] 对原来如此。[UNKNOWN] 怪不得花这么多钱。[UNKNOWN] 嗯素。[UNKNOWN] 简一瑶。[UNKNOWN] 那个。[UNKNOWN] 有人该干干活了。[UNKNOWN] 哎呦  (💬 炸弹反应很快哦 / 咋都是石头这关 / 爱心 / KUSA)
+[70m] ▫️ [UNKNOWN] 哎呦够不着了。[UNKNOWN] 嗯哎呦。[UNKNOWN] 是我幻听了吗。[UNKNOWN] 嗯。[UNKNOWN] 没有你你知道我在说什么吗。[UNKNOWN] 不是没有。[UNKNOWN] 没有那个。[UNKNOWN] 我知道吗。[UNKNOWN] 你知道吗。[UNKNOWN] 啊主要我不知道我  (💬 刚刚猪的动静 / 🐷🐷？！ / KUSA / 偷看 / 是游戏里面猪被抓了的动静，不要在意)
+[71m] 🔥 [UNKNOWN] 知不知道你是在肚肚子呀。[UNKNOWN] 对不是。[UNKNOWN] 我们没有那个了。[UNKNOWN] 我们没有鞭炮了。[UNKNOWN] 我有啥鞭炮炮啊。[UNKNOWN] 那最后一个谁要嗯谁要你要呗。[UNKNOWN] 让你跟他煮飞过去了。[UNKNOWN] 我不是我没干。[UNKNOWN] 我俩中间有份  (💬 KUSA(x3) / 是游戏里面猪被抓了的动静，不要在意 / 哭哭)
+[72m] 🔥 [UNKNOWN] 哈那时间也不实在的。[UNKNOWN] 他可怕可怕的呢实在我但是。[UNKNOWN] 和怕石干的他妈本还是。[UNKNOWN] 是啊是显示它值多少钱石头干的。[UNKNOWN] 哦这个可以直接走哦。[UNKNOWN] 嗯。[UNKNOWN] 跑酷跑酷反反正不是我。[UNKNOWN] 反正不是我书  (💬 KUSA(x11) / tps干的 / 帕可干的！ / 托帕石也要背锅吗 / [大笑])
+[73m] ▫️ [UNKNOWN] 嗯。[UNKNOWN] 原但是是问号还是问号。[UNKNOWN] 起大风啊。[UNKNOWN] 我要找什个东西。[UNKNOWN] 嗯好我不知道。[UNKNOWN] 来得及吗。[UNKNOWN] 咋了。[UNKNOWN] 你说要买。[UNKNOWN] 猪炸死吗。[UNKNOWN] 那不应该把宝石留在地上吗  (💬 爱心 / tps已叛变 / 买不到装备啊 / 经典空大 / 手慢無)
+[77m] 🔥 [UNKNOWN] 那花花对呀那花钻石这么坚硬。[UNKNOWN] 可以可以花可以花啊。[UNKNOWN] 行吗。[UNKNOWN] 没有那个我可是花了钱的。[UNKNOWN] 好像没有那个。[UNKNOWN] 大家各自好运吧。[UNKNOWN] 不是嫁了。[UNKNOWN] 就是不炸也不一定能抓到吧。[UNKNOWN] 我以为我卡到了卡他的太空度  (💬 KUSA(x7) / 一炸炸一群 / 对照实验 / joi后台又有妹妹联系了 / 宝石也炸了)
+[78m] ▫️ [UNKNOWN] 里就是抢肉吃的感觉。[UNKNOWN] 怎么弄嗯。[UNKNOWN] 不错我还得玩了。[UNKNOWN] 但但是我们要被追上了。[UNKNOWN] 哇谢谢我们的合作开始过吗。[UNKNOWN] 是啥。[UNKNOWN] 这好像是鱼带着那个金块跑。[UNKNOWN] 唉哦。[UNKNOWN] 那我们给我刷吗  (💬 KUSA(x3) / 抢两把 / 这pkpk太坏了 / 主播也配合喊斗地主啊 / 轴口夺食)
+[79m] 🔥 [UNKNOWN] 我们要啊我们就抓带着金块的鱼。[UNKNOWN] 不要抓带着诅咒的鱼。[UNKNOWN] 还有它带着TNT的鱼哦。[UNKNOWN] 就是其实其实就是他们乱跑吗。[UNKNOWN] 对就是这一点。[UNKNOWN] 河豚河豚抱呀。[UNKNOWN] 河豚爆了。[UNKNOWN] 哼。[UNKNOWN] 哎要不最后一个  (💬 KUSA(x4) / [轴伊Joi收藏集动态表情包_爆] / 偷看 / 言出法随这块儿 / 哟！)
+[81m] 🔥 [UNKNOWN] 因为你被紫色包围了颤抖吧。[UNKNOWN] 紫色怎么这么坏啊。[UNKNOWN] 怎么又是猪啊。[UNKNOWN] 那我不知道了。[UNKNOWN] 你刚才可能说错话了。[UNKNOWN] 开成紫色的鲍菇。[UNKNOWN] 我这条路你知道我。[UNKNOWN] 这条线出去全部都是紫色吗。[UNKNOWN] 确实他们堵住了已经  (💬 KUSA(x11) / 谁在矿洞里放假钻石啊好坏啊 / 深度思考3秒：爆了 / 紫色的好坏啊 / 爆了)
+[82m] ▫️ [UNKNOWN] 要那个因为它是双刃剑。[UNKNOWN] 真的不是你也不想得。[UNKNOWN] 但是他过来都来了呢。[UNKNOWN] 咋回事啊怎么砸吧。[UNKNOWN] 这都。[UNKNOWN] 抓猪哎呀没抓到。[UNKNOWN] ok哎呀这都抓不到。[UNKNOWN] 啊以后咋了。[UNKNOWN] 我觉得小周进步了  (💬 KUSA(x3) / 差一点点 / 猪猪 / 三连！ / 好冻)
+[83m] ▫️ [UNKNOWN] 你看着高心你看我们已经  (💬 KUSA(x4) / 连着三只猪轴你怎么回事 / 哈哈哈哈 / 吃不到不吃了！ / 该开始对抗了嘛)
+[85m] ▫️ [UNKNOWN] 哦好耶。[UNKNOWN] 但是我们三条命。[UNKNOWN] 歌舞好难啊。[UNKNOWN] 没有。[UNKNOWN] 成功了。[UNKNOWN] 啊我弄就是按那个。[UNKNOWN] 按d好像可以控一下钩子。[UNKNOWN] 我记得但是我好像没控过哦。[UNKNOWN] 这上了这个我们已经很快了  (💬 KUSA(x4) / 三十块买来试试 / 第一件免费 / 一个买不到东西的人 / 免了30块)
+[85m] 🔥 [UNKNOWN] 你这样高控基本上控不到了吧。[UNKNOWN] 反而会撕了准度这些东西  (💬 KUSA / 免了30块 / 哦对哦有优惠券 / 主播 这个第一件免费 免了30块 / 哭哭)
+[87m] ▫️ [UNKNOWN] 哦想死了而且做饭那个啊  (💬 KUSA(x3) / 这里说最喜欢俄罗斯方块会掉好感度吗 / 做菜高手 / 牛哇)
+[88m] ▫️ [UNKNOWN] 装了。[UNKNOWN] 嗯土豆土豆辣椒辣椒。[UNKNOWN] 还是在这史史诗个换换了  (💬 KUSA / 开读 / 勾子范围感觉双刃剑啊)
+[90m] ▫️ [UNKNOWN] 我现在还有点知道啊。[UNKNOWN] 炸了吧这其这也没什么好东西。[UNKNOWN] 好好你可不要。[UNKNOWN] 我们要被追上了。[UNKNOWN] 我接过这一关都门。[UNKNOWN] 哎呦呦嗯色的人 我的刀呢。[UNKNOWN] 要活下去了。[UNKNOWN] 我这次是真的要合作的。[UNKNOWN] 不要内杠听我的不要内杠哎  (💬 KUSA(x4) / 喜欢 / 笑死 / 花了好多炸弹好难过 / 旅途要结束了吗)
+[93m] 🔥 [UNKNOWN] 哎可以。[UNKNOWN] 小小问题感觉。[UNKNOWN] 这好难这。[UNKNOWN] 好好快呀这好难哦。[UNKNOWN] 但但还好。[UNKNOWN] 啊啊。[UNKNOWN] 我要把这个清理了。[UNKNOWN] 哎呦也是嗯。[UNKNOWN] 反正中那里还有我就去你们去吧。[UNKNOWN] 去死吧你  (💬 🐙啊 / 好坏啊这个人)
+[95m] 🔥 [UNKNOWN] 嗯呵。[UNKNOWN] 他他。[UNKNOWN] 嗯没事嗯。[UNKNOWN] 在座各位都是姓怎么是谁。[UNKNOWN] 哦。[UNKNOWN] 愣是。[UNKNOWN] 哎这能做到做不到啊。[UNKNOWN] 诶但是没见啊。[UNKNOWN] 嗯哼好贵阳药水伤好贵呀。[UNKNOWN] 这拜拜  (💬 KUSA / 问号 / 好好好 / 准起来了 / 这把赚好多)
+[95m] 🔥 [UNKNOWN] 行好多骷髅哦你哼。[UNKNOWN] 哦这个还是只能抓圈内的对。[UNKNOWN] 最后十秒钟吗。[UNKNOWN] 我这猪被动了还在闪啊。[UNKNOWN] 那还是把他带回家吧。[UNKNOWN] South five石头还。[UNKNOWN] 我也觉得第一个吧嗯艺术帮手。[UNKNOWN] 啊我他们又追上来了
+[99m] 🔥 [UNKNOWN] 是的。[UNKNOWN] 我去。[UNKNOWN] 哎。[UNKNOWN] 太快了。[UNKNOWN] 哎。[UNKNOWN] 哎呀。[UNKNOWN] 二二连加加。[UNKNOWN] 请问这个是炸弹人游戏吗。[UNKNOWN] 哎呀  (💬 KUSA(x3) / [轴伊Joi收藏集动态表情包_爆](x3) / 太矮的飞鼠不就是 / 爆！ / 二踢脚)
+[102m] ▫️ [UNKNOWN] 我我也有动的。[UNKNOWN] 哎等一下。[UNKNOWN] 是的。[UNKNOWN] 被我们挖空了。[UNKNOWN] 这里都猪。[UNKNOWN] 是的嗯当哒嗯拿出了。[UNKNOWN] 保险箱可以用炸药展示了。[UNKNOWN] 但是他也有钱呢。[UNKNOWN] 用黑谁你看我啊。[UNKNOWN] 我就玩儿我天哪  (💬 团队打法 / 爽诶 / 主播你也有冻 / 其实现在已经不用了 / 最有合作精神的一集)
+[103m] 🔥 [UNKNOWN] 这是最恐怖的。[UNKNOWN] 赢钱是最恐怖的哦。[UNKNOWN] 赢了吗。[UNKNOWN] 嚯我自赢才是最恐怖的。[UNKNOWN] 明天该把小周往死里管了。[UNKNOWN] 啊哈。[UNKNOWN] 这么恐怖。[UNKNOWN] 你干脏活。[UNKNOWN] 我我可以干。[UNKNOWN] 但是准准投我就没有保障了  (💬 KUSA(x15) / 喜欢堵 / 什么动静 / 戒戒你好 / 就玩！)
+[103m] 🔥 [UNKNOWN] 嗯好。[UNKNOWN] 谢谢你好嘿。[UNKNOWN] 祝你有人没有有人购物。[UNKNOWN] 失败直接是你给我很优秀。[UNKNOWN] 真的老是成都人。[UNKNOWN] 也没有那么想买吗。[UNKNOWN] 我也没这么想。[UNKNOWN] 哼 不会以为我真想买吧。[UNKNOWN] 不行了谁才是今天真正的掰拳  (💬 KUSA(x8) / 笑死 / 哈哈哈哈 / 吃不到葡萄说葡萄酸 / 其实也没那么想)
+[104m] 🔥 [UNKNOWN] 哎呀我不行了。[UNKNOWN] 我下次我下次趁。[UNKNOWN] 你们俩出去玩的时候。[UNKNOWN] 我也说也没有很想跟他们俩一起玩。[UNKNOWN] ok。[UNKNOWN] 我可以抓那个。[UNKNOWN] 我没有哎哎呦最后一关了。[UNKNOWN] 是的我们是开了呀。[UNKNOWN] 还有  (💬 开始可以冻小精灵 / 已经自觉下次站到败犬位了吗，够帕 / 被卡位了 / 该扯头发了)
+[105m] ▫️ [UNKNOWN] 抓了两个紫色的。[UNKNOWN] 不行啊。[UNKNOWN] 好哥哥开自动吸附了。[UNKNOWN] 还差四还差六六千块。[UNKNOWN] 我们有六十CPCP之力。[UNKNOWN] Cp。[UNKNOWN] 又有又有东西。[UNKNOWN] 得那个。[UNKNOWN] 姐决。[UNKNOWN] 哎呦  (💬 轴宝 / 扣一千 / 你炸弹呢 / 你们不可以说小轴呀，小轴被说了头就会大大的 / 抓两个币下把用)
+[107m] 🔥 [UNKNOWN] 啊我觉小精灵。[UNKNOWN] 但是其实能看到一些。[UNKNOWN] 对那个了怎么是小心。[UNKNOWN] 什么东西都没了。[UNKNOWN] 早没了。[UNKNOWN] 怎么办。[UNKNOWN] 我这个我这个紫色的我来不及。[UNKNOWN] 哦恢复了我们也没了呀。[UNKNOWN] 我下了五百  (💬 开大 / 主播结束你要跟上冻 / 还有黑暗关 / 你冻啊 / 全被偷完了)
+[108m] ▫️ [UNKNOWN] 玩啥我要开始动态了  (💬 抓完都没四万 / 再见了黄金矿工 / 这关看起来就是已经寄了 / 都没那么多钱 / 主播冷冻箱咋还留着)
+[110m] 🔥 [UNKNOWN] 哎哎我们最值钱是一样一样的。[UNKNOWN] 耶耶。[UNKNOWN] 哎么哎呀小朵花。[UNKNOWN] 哎个好像奶龙大笑。[UNKNOWN] 嗯给大伙增加游戏难度来了。[UNKNOWN] 不错。[UNKNOWN] 啊来点赞。[UNKNOWN] 哎呀什么只能点一个啊。[UNKNOWN] 行吧那我给你们点一个  (💬 KUSA(x11) / 对抗！ / hhh / 少了10w / 感觉就是照着奶龙做的)
+[110m] 🔥 [UNKNOWN] 我们都给小胖点了。[UNKNOWN] 我吃然后发现点不了。[UNKNOWN] 我们我们玩那个一把竞争模式。[UNKNOWN] 好像还是我能当商人了。[UNKNOWN] 这还有这么多装扮的  (💬 KUSA / 小帕怎么没点赞 / 睡了 / 对抗对抗 / 感觉这游戏塑料味好重)
+[112m] ▫️ [UNKNOWN] 最后打一把那个接近应该差不多。[UNKNOWN] 对呀。[UNKNOWN] 我们也可以三v三也可以。[UNKNOWN] 混战。[UNKNOWN] 对。[UNKNOWN] 我不你现在可以换了吧。[UNKNOWN] 我不知道就是个能干嘛的呀。[UNKNOWN] 砸钱了。[UNKNOWN] 好我也不行了  (💬 喜欢 / 睡了 / 我来！ / 你就无视那个箱子图标吧！ / 爽诶)
+[114m] ▫️ [UNKNOWN] 哦。[UNKNOWN] 哎呦好哎呦。[UNKNOWN] 什宽三百四十五的啥。[UNKNOWN] 好像买了冰箱啊。[UNKNOWN] 好可爱花了三百多。[UNKNOWN] 也也行吧。[UNKNOWN] 但他不是动全场吗。[UNKNOWN] 在这个竞技模式里有好用识。[UNKNOWN] 对然后你会把我们一起冻上吗  (💬 KUSA(x6) / 三十 / 和平模式结束了 / 经典不知到自己买了啥 / 你怎么买了个这么贵的)
+[115m] 🔥 [UNKNOWN] 对啊。[UNKNOWN] 太糟糕了  (💬 不过换位倒也公平 / 要不有人老在中间 / KUSA / 这岩浆像蜂蜜 / 做的像芬达)
+[116m] 🔥 [UNKNOWN] 我要小心啊。[UNKNOWN] 是嗯嗯哎呀购物失败。[UNKNOWN] 哎呦不要买这个九百三。[UNKNOWN] 我又买了什么啊。[UNKNOWN] 奔头卖了谷歌收藏册减了三十块。[UNKNOWN] 右边有一百八的啊。[UNKNOWN] 二百零五标了。[UNKNOWN] 为什么购物这么难啊。[UNKNOWN] 我再也不买东西了  (💬 KUSA(x21) / 冤大头 / IS THIS JUST FANTA SEA? / 小心东西就给人抢了 / 富有)
+[118m] ▫️ [UNKNOWN] 我想把它收回来  (💬 读！ / 手慢连读都没读上 / 帕帕快买不起道具了哈哈哈 / pkpk好可怜 / 这你不读)
+[119m] ▫️ [UNKNOWN] 刚才。[UNKNOWN] 嗯但是他们很远先猪。[UNKNOWN] 最后一钩。[UNKNOWN] 我能那竞技模式啊。[UNKNOWN] 挤别人。[UNKNOWN] 被别人挤着没钩上来的话。[UNKNOWN] 这最后一个个这影太难难差。[UNKNOWN] 了抓。[UNKNOWN] 怎么办。[UNKNOWN] 来怎么赢啊  (💬 可以把钻石鼹鼠冻自己面前 / 哇塞 米米2个袋子 拿了3k6 / 有优势 / 刚刚猪群在你正下方，为什么不冻 / 这不冻‘’)
+[123m] 🔥 [UNKNOWN] 用了那个我g。[UNKNOWN] 那。[UNKNOWN] 应该是这个位置啊。[UNKNOWN] 错了。[UNKNOWN] 这蝙蝠真的好照回来。[UNKNOWN] 哎呀。[UNKNOWN] 伤了蝙蝠真的好重啊。[UNKNOWN] 把这个嗯。[UNKNOWN] 谢谢你蝙蝠真的好重啊。[UNKNOWN] over time  (💬 KUSA(x5) / 主播来打猎来的 / 蝙蝠狩猎者 / 最爱蝙蝠之人 / 需要加速了)
+[123m] 🔥 [UNKNOWN] 哎输了输了。[UNKNOWN] 小巴没有出现在听。[UNKNOWN] 不是我不同意。[UNKNOWN] 我支持再开一局。[UNKNOWN] 哎行。[UNKNOWN] 支持我吐了。[UNKNOWN] 不是我中途要刷那个钻石。[UNKNOWN] 一直歪一直歪呀。[UNKNOWN] 我也把那个钻石是炸了  (💬 KUSA(x3) / 哈哈哈 / 第二也不赖 / 差一位数 / 我们是冠军！)
+[123m] 🔥 [UNKNOWN] 急死我了钻石给给了  (💬 KUSA / 我们是冠军！ / 千万要把冰冻留着不用 / 我们是亚军！ / 轴饱眼睛看金块余光看钩子试试)
+[125m] ▫️ [UNKNOWN] 为什么我在大招。[UNKNOWN] 来不及了。[UNKNOWN] 没有达到啊。[UNKNOWN] 两灯。[UNKNOWN] 最后一钩正棒时。[UNKNOWN] 我看电竞究竟学了些什么东西。[UNKNOWN] 还要q一下谁以这真。[UNKNOWN] 哎呀。[UNKNOWN] 独博我我不毒我没看。[UNKNOWN] 抓还好抓  (💬 KUSA / 运气不错 / 轴宝开过大吗 / 我们是冠军 / 主播有学过线速度和角速度吗)
+[129m] 🔥 [UNKNOWN] no。[UNKNOWN] 借一千。[UNKNOWN] 我有一千块。[UNKNOWN] 冷静冷静。[UNKNOWN] 我在哪里。[UNKNOWN] 我在这里。[UNKNOWN] 哎呀我不要这个。[UNKNOWN] 看一下啊好多钱呀。[UNKNOWN] 那这怎么办呢。[UNKNOWN] 没货这个猪会死吗  (💬 KUSA(x6) / 戒戒你好 / 读博害人 / 坏了，读完垫底了 / 哈哈你不读都不会到第三)
+[130m] ▫️ [UNKNOWN] 为什么。[UNKNOWN] 啊不计哈哈可恶。[UNKNOWN] 嗯对啊和卡枇琶嘞。[UNKNOWN] 海豚还真是我在哪儿。[UNKNOWN] 那还好。[UNKNOWN] 这丑像火甲寿司一样。[UNKNOWN] 那我要这个。[UNKNOWN] 嗯哦有可能有时候哎呀。[UNKNOWN] 炸了吧。[UNKNOWN] 啊  (💬 水豚 / 帅气 / 还有个骨头 / 还有个骨头（ / 卡巴尼拉警长)
+[134m] ▫️ [UNKNOWN] 这不对不对不对。[UNKNOWN] 嗯还有决胜时刻。[UNKNOWN] 那嗯。[UNKNOWN] 我自己没故意的吧 哎呀。[UNKNOWN] 这个不给吗。[UNKNOWN] 这个时刻。[UNKNOWN] no。[UNKNOWN] 耶。[UNKNOWN] 呃。[UNKNOWN] 哇MVP。[UNKNOWN] 啊gentlemen  (💬 KUSA(x9) / 可惜 / 原创表情 / 感觉可以优先抢力量药水，有力量优势好明显 / 连空三下)
+[134m] 🔥 [UNKNOWN] 好痛苦。[UNKNOWN] 耶我家公洗牌了。[UNKNOWN] 洗牌了。[UNKNOWN] 耶我下播呗。[UNKNOWN] 去吧我又我最勤劳。[UNKNOWN] 你有n杠七了我给你天。[UNKNOWN] 我我给你点。[UNKNOWN] 唉我还没点呢。[UNKNOWN] 怎哦你来了。[UNKNOWN] 我们要不为什么不跟我点呢  (💬 KUSA(x8) / 原创表情 / 区区区 / 本来还咬的很紧的 / 流水的第一，铁打的倒一)
+[135m] 🔥 [UNKNOWN] 我不是我手太慢了。[UNKNOWN] 我们要不再来一局。[UNKNOWN] 让就也。[UNKNOWN] 不必吧。[UNKNOWN] 也都行。[UNKNOWN] 我也都行。[UNKNOWN] 你要演到什么时候准备了。[UNKNOWN] 嗯嗯。[UNKNOWN] Three it。[UNKNOWN] 为什么你长得跟我一样  (💬 KUSA / 流水的第一，铁打的倒一 / 初中生该睡觉了)
+[136m] 🔥 [UNKNOWN] 对呀更分不清了是吗。[UNKNOWN] 是的好多钱。[UNKNOWN] 前面块石头挡的很。[UNKNOWN] 讨厌上我帮你把石头清了吧小哲。[UNKNOWN] 不至于。[UNKNOWN] 嗯不认识哈哈。[UNKNOWN] 青石头还被打落的。[UNKNOWN] 哎哈哈。[UNKNOWN] 不允许这个行为  (💬 KUSA(x3) / 好气呀 / 准备好保送！ / 商务局来了 / 太爱了)
+[136m] ▫️ [UNKNOWN] 最后一随便玩玩吧。[UNKNOWN] 啊。[UNKNOWN] 唉好。[UNKNOWN] 哦。[UNKNOWN] 嗯没哦可以了。[UNKNOWN] 我会在努力干干活啊。[UNKNOWN] 被抢。[UNKNOWN] 你的你的生活怎么样耶。[UNKNOWN] 你这脏货真有点脏了一个字吗。[UNKNOWN] 刚刚这个这真疼啊  (💬 滑了 / 哎呀滑了 / 还有脱钩 / 冷冻来一个 / 听到滑了就开始笑)
+[138m] 🔥 [UNKNOWN] 你怎么抢我招火。[UNKNOWN] 因为我抢了你的钻石。[UNKNOWN] 所以你要抢我的脏火吗。[UNKNOWN] 好。[UNKNOWN] 嗯以德报怨啊。[UNKNOWN] 不是说好的保送吗。[UNKNOWN] 哎呀不用不不要抓呀来。[UNKNOWN] 怎么感觉。[UNKNOWN] 真的是开始眼六手都喝  (💬 KUSA(x6) / 好可爱w / 小手不太干净 / 偷了别人七百确实是藏活啊 / 有演员)
+[138m] 🔥 [UNKNOWN] 哎这这骨头不好抓呀。[UNKNOWN] 哎呦。[UNKNOWN] 这骨头确实有点刁钻哈。[UNKNOWN] 这这不你也想抓那个骨头。[UNKNOWN] 我只想抓那个。[UNKNOWN] 哦。[UNKNOWN] 还能抓骨头人抓呀。[UNKNOWN] 我我要我要赌两千五百五。[UNKNOWN] 啊那我毒二啊哦  (💬 KUSA(x4) / 黑幕 / 保送瞧不起人！ / 假赛！ / 力量药水来一个)
+[141m] 🔥 [UNKNOWN] 好。[UNKNOWN] 走哇赢了三千多。[UNKNOWN] 赢了三千多。[UNKNOWN] 是呀是呀。[UNKNOWN] 怎么回事。[UNKNOWN] 把最贵的买了。[UNKNOWN] 啊那么便宜啊。[UNKNOWN] 对呀黑五黑五。[UNKNOWN] 嗯拿不到。[UNKNOWN] 拿到了。[UNKNOWN] 不好意思不是等一下  (💬 KUSA(x3) / 读博赢了 / 强运的回响 / 定制冠军 / 读神来了)
+[142m] 🔥 [UNKNOWN] 等一下我帮你打路。[UNKNOWN] 你打入我在帮你打路。[UNKNOWN] 我感觉我像什么领导。[UNKNOWN] 然后陪领导打打棒球。[UNKNOWN] 为什么了。[UNKNOWN] 打乒乓球打羽毛球。[UNKNOWN] 我我行了。[UNKNOWN] 我能领导我来。[UNKNOWN] 好伤我。[UNKNOWN] 太太难让了这球  (💬 KUSA(x9) / 轴总(x4) / 流汗 / 哈哈哈哈 / 商务矿工)
+[142m] 🔥 [UNKNOWN] 我跟我我跟我朋友打球的时候。[UNKNOWN] 他生理期我就疯狂给他喂球。[UNKNOWN] 不是可是错然后如何。[UNKNOWN] 嗯我还不错但是不行你看。[UNKNOWN] 这个看可以这个小雨呀。[UNKNOWN] 小胖回头给你们生生食不错了。[UNKNOWN] 那可太好了啊。[UNKNOWN] 来这边弄哎呀哎呀哈  (💬 KUSA(x5) / 轴总 / 两个收藏册能叠加吗 / 领导最喜欢那种让了像没让的 / 小帕小米啊，难道这金块能自己到你轴姐手里来吗)
+[143m] 🔥 [UNKNOWN] 对你怎么回事。[UNKNOWN] 哎不是我怎么回事。[UNKNOWN] 您拿您哪。[UNKNOWN] 唉下面的没了。[UNKNOWN] 这是呃不下面可以抓。[UNKNOWN] 但是那个速度变慢而已嗯。[UNKNOWN] 快把那个骷髅夹走快点。[UNKNOWN] 别让领导看见这种脏东西啊。[UNKNOWN] 好嗯哎呀哎呀失败了  (💬 KUSA(x11) / 商务起来了 / 小帕叛逆期了 / 太想进步了 / 定制冠军了)
+[144m] 🔥 [UNKNOWN] 差一点点。[UNKNOWN] 哦不对啊我买了b血的。[UNKNOWN] 我给你抓窟窿。[UNKNOWN] 哦那不能抢了yeyeah。[UNKNOWN] 这是什么游戏。[UNKNOWN] 这是下意思的。[UNKNOWN] 老板老板找我。[UNKNOWN] 有着有着小弟机会。[UNKNOWN] 不是。[UNKNOWN] 不是不不是不是不是  (💬 KUSA(x7) / 别让领导看见赃东西太变态了 / 25的药水不要吗 / 。。。 / 这才是正常的商务)
+[145m] 🔥 [UNKNOWN] 不知道这超打呢。[UNKNOWN] 我这下一关。[UNKNOWN] 最后一关了呢还有机会。[UNKNOWN] 还有机会。[UNKNOWN] 别急别急。[UNKNOWN] 嗯嗯。[UNKNOWN] 嗯。[UNKNOWN] 太难了当员工哦。[UNKNOWN] 哎这个波波这个不夹到他好难哪。[UNKNOWN] 你努力抓那个蝙蝠啊啊  (💬 KUSA(x4) / 下面的人太不懂事了 / 你抓个力量药水要三钩就知道为什么没有大优势了() / 不能让领导觉得你让她来了)
+[146m] 🔥 [UNKNOWN] 好唱的好哎呀。[UNKNOWN] 哎嘿哎差点石头。[UNKNOWN] 没有石头可以抓了 蝙蝠蝙蝠蝠。[UNKNOWN] 对然蝙蝠都到你脸上。[UNKNOWN] 唉所以如果蝙蝠给你扣钱。[UNKNOWN] 能不能扣去蝙蝠啊。[UNKNOWN] 不为什么这么多钱啊。[UNKNOWN] 不会我试试谢谢你  (💬 KUSA(x14) / 我们是冠军！(x3) / 我们是冠军 / 这么厉害 / 纯纯的假赛！)
+[146m] 🔥 [UNKNOWN] 哎假钻石嗯。[UNKNOWN] 哦是是蝙蝠蝙蝠蝙蝠蝙蝠。[UNKNOWN] 他也不是平台他是兄弟。[UNKNOWN] 哎呦不错不错不错。[UNKNOWN] 谢谢大家谢谢这个小胖小米啊。[UNKNOWN] 都说了我们是等边三角形。[UNKNOWN] 是这样的。[UNKNOWN] 是这样年度最佳员工来了还  (💬 KUSA(x12) / 我们是冠军！(x3) / 我们是冠军 / 最后15s有1.5倍啊 / 最后时间1.5倍)
+[147m] 🔥 [UNKNOWN] 回来不来。[UNKNOWN] 好的好的。[UNKNOWN] 你好我们今天就到这儿了。[UNKNOWN] 嗯嗯可以可以。[UNKNOWN] 早点休息。[UNKNOWN] 好的拜。[UNKNOWN] 拜拜开心拜。[UNKNOWN] 拜。[UNKNOWN] 结束了。[UNKNOWN] 哎呀我怎么怎么回事。[UNKNOWN] 最后怎么变成了别的游戏了  (💬 睡了(x5) / KUSA(x4) / 喜欢(x4) / 下班(x3) / 好哦(x3))
+[148m] 🔥 [UNKNOWN] 我感觉我可以努力一下。[UNKNOWN] 我还给你自己准备了。[UNKNOWN] 借口。[UNKNOWN] 今天就玩到这了。[UNKNOWN] 我明天是困困夜死电台。[UNKNOWN] 嗯。[UNKNOWN] 谈什么 嗯。[UNKNOWN] 他们那个开箱子在哪开的这个吗。[UNKNOWN] 哦。[UNKNOWN] 他们那个CP在那得了这个AI动画  (💬 KUSA(x10) / 好哦(x3) / 10 / 喜欢 / 睡了)
+[148m] 🔥 [UNKNOWN] 真是太AI了。[UNKNOWN] 谢欢迎图弟爱。[UNKNOWN] 谢谢周光美操作的弹幕夸好招同单。[UNKNOWN] 问我是不是被你威胁了。[UNKNOWN] 我才发现我是屈打成招了。[UNKNOWN] 是神经病。[UNKNOWN] 谢谢这个希菌的灯牌。[UNKNOWN] 谢谢。[UNKNOWN] 嗯  (💬 KUSA(x10) / 9/10(x3) / 10 / 10/10 / 新物品怎么还是emoji)
+[149m] 🔥 [UNKNOWN] 什么病东西啊。[UNKNOWN] 我现在有多少CP了呀。[UNKNOWN] 怎么看呢。[UNKNOWN] 在哪看呢。[UNKNOWN] 嗯。[UNKNOWN] 这个反正AIAI游戏很反人的。[UNKNOWN] 也没一关开头不知道。[UNKNOWN] 就感觉和和人做的游戏它就不一样。[UNKNOWN] 好奇怪  (💬 KUSA(x3) / 9/10 / 不赖 / 生涯档案？ / 这个ui真不是ow吗我一直想问（）)
+[149m] 🔥 [UNKNOWN] 嗯。[UNKNOWN] 经典版有版权让管什么。[UNKNOWN] 好像好像有版权。[UNKNOWN] 嗯。[UNKNOWN] 怎么看我得了多少个CP呀。[UNKNOWN] 我想知道他们有六十CP玩儿多久。[UNKNOWN] 我不知道算了。[UNKNOWN] 对好多信息闪过。[UNKNOWN] 看不过来都  (💬 KUSA(x13) / 爱心 / 是啊，预制菜中的预制菜 / 好多信息一闪而过看不过来啊（ / 米帕轴挖矿冠军)
+[150m] 🔥 [UNKNOWN] 嗯哈。[UNKNOWN] 我今天我玩到这了。[UNKNOWN] 明天酷我一人间。[UNKNOWN] 再杂谈再见吧。[UNKNOWN] 今天也是体验到当领导的感觉了。[UNKNOWN] 以后等我工作了。[UNKNOWN] 我知道怎么当领导了。[UNKNOWN] 嗯。[UNKNOWN] 那你就明天见。[UNKNOWN] 吧  (💬 睡了(x20) / KUSA(x14) / 下班(x3) / [轴伊Joi收藏集动态表情包_睡觉] / 8888)
+[150m] 🔥 [UNKNOWN] 拜拜。[UNKNOWN] 晚安。[UNKNOWN] 拜拜。[UNKNOWN] 直接当领导。[UNKNOWN] 谢谢欧秋公的灯牌一下。[UNKNOWN] 我不知道因为我有当领导经验。[UNKNOWN] 我去应聘我就跟你说。[UNKNOWN] 我有当领导的经验。[UNKNOWN] 像然后我们就是。[UNKNOWN] 小海亲密之旅信息啊  (💬 睡了(x18) / 下班(x9) / KUSA(x8) / 还真是(x3) / 哭哭)
+[151m] 🔥 [UNKNOWN] 有拐人经历还真是还真有了。[UNKNOWN] 嗯拜晚安。[UNKNOWN] 下班。[UNKNOWN] 小不小不小妹儿好不好不好。[UNKNOWN] 他没有没没有没哦。[UNKNOWN] 前面呃留前面有什么。[UNKNOWN] 谢谢哦。[UNKNOWN] 姑姑的粉团灯牌儿。[UNKNOWN] 他竹炭十二兰尼切二LFAFWVCZ  (💬 下班(x8) / KUSA(x5) / 还真是(x3) / 还有专门招领导的 / 确实你有管人经验)
+[153m] ▫️ [UNKNOWN] 谢谢亲春。[UNKNOWN] 欢迎光迎爱心哦。[UNKNOWN] 谢谢。[UNKNOWN] FTX的钢本屋。[UNKNOWN] 谢谢李阿栋的冈本赢怕。[UNKNOWN] 谢谢。[UNKNOWN] 土鸡爱心的爱c都在说主播去之后。[UNKNOWN] 我看着主播是为了后面对抗部分。[UNKNOWN] 说小怕你好强我和米对一把吗  (💬 [轴伊Joi收藏集动态表情包_猴] / KUSA / 我不敢想主播念完这一大段咏唱能放出来什么招式 / 喜欢)
+[154m] 🔥 [UNKNOWN] 谢谢这种机智。[UNKNOWN] 谢。[UNKNOWN] 有油的钢本主播有不会的。[UNKNOWN] 西西怪乖乖问明天。[UNKNOWN] 我怕克我看他头比比大。[UNKNOWN] 哪个部分。[UNKNOWN] 谢谢金晶妈的爱c还在嘴硬。[UNKNOWN] 嗯。[UNKNOWN] 哦是然后我们就是新改的亲密之  (💬 睡了(x9) / 下班(x4) / 8888(x3) / 晚安晚安 / KUSA)
+[154m] 🔥 [UNKNOWN] 嗯嗯。[UNKNOWN] 拜拜。[UNKNOWN] 按圈圈的部分哦。[UNKNOWN] 不是摁键鼠标左键就可以了么然。[UNKNOWN] 拜拜。[UNKNOWN] 晚安。[UNKNOWN] 西亚邦。[UNKNOWN] 刚才唱过了拜拜谢上那个芙灯派。[UNKNOWN] 谢谢拜。[UNKNOWN] 拜。[UNKNOWN] 为什么留四个冰箱  (💬 睡了(x12) / 8888(x4) / 下班(x4) / 偷看 / 8888888)
+[155m] 🔥 [UNKNOWN] 感觉没有什么好用的时候啊。[UNKNOWN] 就是你说。[UNKNOWN] 嗯之之前吧。[UNKNOWN] 我感觉没有什么好用的时候啊。[UNKNOWN] 不知道啊。[UNKNOWN] 感觉冰箱也没他。[UNKNOWN] 很有用我感觉拜拜。[UNKNOWN] 晚安。[UNKNOWN] bye。[UNKNOWN] byye  (💬 睡了(x20) / 偷看 / 88 / 丸安儿轴宝 / 精灵都把你们挖穿了)
+[156m] 🔥 [UNKNOWN] 拜伴儿  (💬 睡了(x18) / buaibuai / 白白~ / [轴伊Joi收藏集动态表情包_睡觉] / 爱心)
