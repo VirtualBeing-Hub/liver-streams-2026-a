@@ -1,0 +1,211 @@
+## 晚安回复
+
+---
+generatedAt: "2026-12-06T08:45:08.063Z"
+sourceHighlight: "录制-1727076670-20261206-131228-742-午休小唱哇塞塞_AI_HIGHLIGHT.txt"
+provider: "daiYu"
+model: "gpt-6-luna"
+fallback: false
+attempts:
+  - provider: "daiYu"
+    model: "gpt-6-luna"
+    status: "success"
+    finishReason: "completed"
+    maxTokens: 100000
+    completionTokens: 815
+    promptTokens: 27344
+    cachedTokens: 4224
+    cacheWriteTokens: 0
+    reasoningTokens: 706
+    apiModeRequested: "responses"
+    apiModeUsed: "responses"
+    sharedPromptCacheKey: "643af862afe964cebd7e95d2c4399c4f14ccd43cd893660994d8b159cb5a18c4"
+    sharedPromptPrefixChars: 33706
+    explicitPromptCache: "implicit_routed"
+    promptCacheRolloutBucket: 6274
+    totalTokens: 28159
+    requestId: "828a5d59-f8b4-42a4-b93e-99db85dcac8c"
+    responseId: "resp_05e03605f9ce07cb016b152084c6f887d0bcb7e95214b047df"
+    requestStarted: true
+---
+午休小唱从散光聊到怕冷，转眼认真学歌半小时，歌词越唱越有自己的味道，笑死我了。中途还惦记高压锅牛腩、奶绿和充电器，生活感拉满。后面聊青春和心事，听得小粉螈又笑又心疼。嗓子辛苦啦，记得吃饱喝水，好好歇歇捏。
+
+---
+
+## Highlight
+
+【摘要】(保留率: 前35%热度 + 10%随机)
+---
+【参与者】计划参与: 无
+【参与者】实际出声: 无
+【归属说明】名单不证明逐句身份；实际出声仅指音轨匹配，也可能来自被观看内容。UNKNOWN和匿名标签不可归给房主。
+---
+[0m] ▫️ [UNKNOWN] 我不知道还没下雪呢。[UNKNOWN] 下雪了。[UNKNOWN] 歌还没唱完那先唠会儿。[UNKNOWN] 我感觉我的一只眼睛。[UNKNOWN] 哎我的眼睛我的眼睛是这样的。[UNKNOWN] 我有我一只眼睛的那个散光笔。[UNKNOWN] 另一只严重一点。[UNKNOWN] 有时候觉得。[UNKNOWN] 眼神有点不聚光  (💬 盯盯(x15) / 呆呆(x7) / 凝视(x3) / 还真是 / 我这，一直在下小雨)
+[1m] 🔥 [UNKNOWN] 谢谢嘿在二m的喜欢你喜欢你。[UNKNOWN] 谢谢啦喜欢你。[UNKNOWN] 啊不侧躺着玩手机。[UNKNOWN] 玩的晚侧躺着玩手机。[UNKNOWN] 屏幕有点大我觉得。[UNKNOWN] 真的我感觉我电脑屏幕太大了。[UNKNOWN] 中午好呢。[UNKNOWN] 中午好呢。[UNKNOWN] 散光一两百度就散光一两百度已  (💬 呆呆(x14) / 盯盯(x14) / 中午好(x3) / 侧躺着玩手机玩的吧 / 问号)
+[2m] 🔥 [UNKNOWN] 已挺挺那个吧晃晃一晃。[UNKNOWN] 晃动一身体体。[UNKNOWN] 动动日中。[UNKNOWN] 中午好中午好。[UNKNOWN] 中午中午好中午好。[UNKNOWN] 中午好中午好。[UNKNOWN] 中午好中午好。[UNKNOWN] 中午好中午好。[UNKNOWN] 中日中午午休吗。[UNKNOWN] 我都缩在被子里不想出去  (💬 炸毛(x10) / 中午好(x10) / 盯盯(x10) / 呆呆(x4) / 球球你啦(x3))
+[2m] 🔥 [UNKNOWN] 不想出我也是。[UNKNOWN] 我感觉一两白吧。[UNKNOWN] 我现在真的发现我。[UNKNOWN] 前两天嗓子不舒服到底是为什么。[UNKNOWN] 其实就是因为。[UNKNOWN] 就是因为我把脖子冷到了。[UNKNOWN] 但是脖子这个东西。[UNKNOWN] 我好像真的不能冷到。[UNKNOWN] 我又等到就是我一冷到  (💬 盯盯(x11) / 炸毛(x8) / 你是对的(x6) / 呆呆(x5) / 球球你啦)
+[3m] 🔥 [UNKNOWN] 我的皮肤的各种地方。[UNKNOWN] 我就会出问题。[UNKNOWN] 没想思给跳荡。[UNKNOWN] 跳。[UNKNOWN] 是的。[UNKNOWN] 酒舞大耳都不能动的。[UNKNOWN] 喜兔。[UNKNOWN] 其实我怕了也就算了。[UNKNOWN] 我还怕热。[UNKNOWN] 什么脆皮  (💬 你是对的(x10) / 盯盯(x10) / 炸毛(x7) / 呆呆(x6) / 球球你啦(x3))
+[3m] 🔥 [UNKNOWN] 是的露肤度为零啊。[UNKNOWN] 什么脆皮。[UNKNOWN] 已经不再年轻了。[UNKNOWN] 真的已经不年轻了。[UNKNOWN] 先是当妈妈的年间。[UNKNOWN] 谢下昨天的黑屏的舰长吧。[UNKNOWN] 谢梁秋二一的舰长。[UNKNOWN] 谢五蛋骑士的舰长。[UNKNOWN] 谢阡陌的舰长  (💬 盯盯(x10) / 你是对的(x7) / 呆呆(x5) / 问号 / 又在抖)
+[4m] ▫️ [UNKNOWN] 内热严重不懂不懂  (💬 盯盯(x7) / 呆呆 / 轻哼 / 枝堇要不冬天在南方生活吧 / 惊呆)
+[5m] ▫️ [UNKNOWN] 虽然我听过但。[UNKNOWN] 你说这个。[UNKNOWN] 就想笑了挺意思。[UNKNOWN] 看看哪个总督点呢。[UNKNOWN] 吃大井后还会有大运环节吗。[UNKNOWN] 会有的会有的会有的。[UNKNOWN] 要不唱了听一下听一下  (💬 问号(x11) / 盯盯(x8) / slg！slg！slg！slg！slg！slg！slg！slg！slg！slg！slg！slg！ / 少女祈祷 / ？？？)
+[6m] ▫️ [UNKNOWN] 听歌听我找不到调。[UNKNOWN] 他深爱你尽欢季。[UNKNOWN] 怎么好呢。[UNKNOWN] 我确实对你唱歌要幸福哥。[UNKNOWN] 那年红雪冬起水袖难。[UNKNOWN] 主要是其实逼我也没有用。[UNKNOWN] 因为我不吃我不吃鸭力。[UNKNOWN] 我只能说那我就到这里了  (💬 盯盯(x15) / 少女祈祷(x3) / 呆呆 / 你先别急 / 你是对的)
+[8m] 🔥 [UNKNOWN] 什么寻环境。[UNKNOWN] 大家曾经。[UNKNOWN] 今天不当福利了。[UNKNOWN] 今天不当福利了。[UNKNOWN] 谁还记得出春群是你的受益。[UNKNOWN] 你竟然是你去  (💬 盯盯(x9) / 你是对的(x5) / 又不吃压力了 / 惊呆 / 压力不到一只小猪)
+[10m] ▫️ [UNKNOWN] 在自己力所能及的。[UNKNOWN] 台北的。[UNKNOWN] 去忘记心窗就够  (💬 盯盯(x9) / 轻哼 / 凝视 / 少女祈祷 / 呆呆)
+[12m] ▫️ [UNKNOWN] 已经要谢天谢地。[UNKNOWN] 也会考不下去的天。[UNKNOWN] 什么钢蹦太谦虚了  (💬 少女祈祷(x3) / 流汗 / [UPOWER_1150976664_小猪猪] / 唱巴哥唱的非常之有自己的风格（不是 / 呆呆)
+[14m] ▫️ [UNKNOWN] 路过人间爱都有期限  (💬 盯盯(x3) / 少女祈祷 / 凝视 / 轻哼 / 惊呆)
+[15m] ▫️ [UNKNOWN] 无非一瞬间美的并肩。[UNKNOWN] 也许最后会也许最后会谁也不想见。[UNKNOWN] 都不相信  (💬 少女祈祷 / 轻哼 / 招了 / 惊呆 / 好高)
+[17m] ▫️ [UNKNOWN] 那但是心里面也。[UNKNOWN] 牛。[UNKNOWN] 渺无人知  (💬 盯盯(x3) / 好听 / 呆呆 / 喜欢呢 / 少女祈祷)
+[19m] ▫️ [UNKNOWN] 苏打绿都不会这样子。[UNKNOWN] 经过星空呃哈哈  (💬 盯盯(x7) / 凝视(x5) / 你是对的(x3) / 炸毛 / 想赖了)
+[20m] 🔥 [UNKNOWN] 花生我是走。[UNKNOWN] 是我真的我抖不来这首继续说好的。[UNKNOWN] 远去的时光里身边。[UNKNOWN] 我今身流过去。[UNKNOWN] 夕阳西顷可肩庞多大。[UNKNOWN] 你将不灭执念人在。[UNKNOWN] 我就有。[UNKNOWN] 好。[UNKNOWN] 我在等你。[UNKNOWN] 灯下挽着脚雨雨  (💬 够抖(x8) / 盯盯(x4) / 问号(x3) / 招了 / 没事，我暂时没想点的，你别怕[龇牙])
+[21m] ▫️ [UNKNOWN] 满城坚地仅此生的对对你  (💬 盯盯(x7) / 多好听 / 娘念开头 / 一秒猜到堇大姐会唱什么部分 / 还真是抖抖)
+[22m] 🔥 [UNKNOWN] 你说一周十整一一周十整。[UNKNOWN] 有点想多了真的兄弟有点想多了。[UNKNOWN] 真的有点想多了你。[UNKNOWN] 扭一下。[UNKNOWN] 你梦里的最近锁不定的那一周十首。[UNKNOWN] 嗯。[UNKNOWN] 是嗯是心愿的眼神。[UNKNOWN] 哎我就反彩自信急不急啊  (💬 你是对的(x14) / 盯盯(x6) / 问号 / 🐖 / 呆呆)
+[23m] 🔥 [UNKNOWN] 哈当是。[UNKNOWN] 忍不住又沉沦。[UNKNOWN] 都气死了是不是。[UNKNOWN] 你现在才知道我反踩自己吗。[UNKNOWN] 哎你急不急。[UNKNOWN] 有过天真。[UNKNOWN] 有过牺牲。[UNKNOWN] 被爱筛选过程。[UNKNOWN] 学会认真学会忠诚。[UNKNOWN] 进化成更好的人  (💬 你是对的(x21) / 盯盯(x5) / 呆呆(x4) / 够堇(x4) / 惊呆)
+[24m] ▫️ [UNKNOWN] 来一下。[UNKNOWN] 调戏嫦娥。[UNKNOWN] 我其实主要是不懂啊。[UNKNOWN] 当时那场直播最后。[UNKNOWN] 保持大声。[UNKNOWN] 转到了最后真心的就不。[UNKNOWN] 懂得永恒。[UNKNOWN] 得要我们  (💬 盯盯(x23) / 你是对的 / 惊呆 / 来一下了吗 / 偷看中)
+[27m] ▫️ [UNKNOWN] 有几道旋转门转到了最后。[UNKNOWN] 试着才能生存。[UNKNOWN] 学会认真。[UNKNOWN] 情话成更好。[UNKNOWN] 懂得永恒得要  (💬 感觉两遍下来就能唱了 / 学歌天才来的)
+[29m] ▫️ [UNKNOWN] 想不起我有什么没听过。[UNKNOWN] 我好冷我去换一件衣服。[UNKNOWN] 我好冷我好冷。[UNKNOWN] 我加了衣服 可以。[UNKNOWN] 哎为什么有降噪啊。[UNKNOWN] 我把降噪唱歌。[UNKNOWN] 降噪关了音质会不会好一点。[UNKNOWN] 哎我把这个静音调。[UNKNOWN] 小我唱歌的时候  (💬 盯盯(x22) / 去吧(x3) / 去吧去吧 / 呆呆 / 抓心挠肝了)
+[31m] 🔥 [UNKNOWN] 如果听到自己的幻想人生。[UNKNOWN] 我就会觉得特别奇怪。[UNKNOWN] 我调小一点。[UNKNOWN] 他扣的扣的都谢谢啥等的。[UNKNOWN] 打快百个谢谢你啊。[UNKNOWN] 我不知道嗯。[UNKNOWN] 你若化成风。[UNKNOWN] 爱 啊。[UNKNOWN] 我幻化成宇啊哈  (💬 问号(x5) / ？？？(x3) / 王中王换成双汇了 / 试试呢 / 闭麦就生分了啊)
+[32m] 🔥 [UNKNOWN] 是这种的。[UNKNOWN] 我甚至都找不到。[UNKNOWN] 但是。[UNKNOWN] 这个没有都没伴奏了。[UNKNOWN] 而这个都没伴奏的。[UNKNOWN] 肯定笑笑啊哈呼唤花成欲嗯。[UNKNOWN] 哼守护你身边啊一笑为红颜。[UNKNOWN] 你若化长风。[UNKNOWN] 喝酒伴走呢  (💬 问号(x23) / 盯盯(x6) / 球球你啦(x3) / ？？？ / 呆呆)
+[33m] 🔥 [UNKNOWN] 其实我觉得这个程度还好啦。[UNKNOWN] 我刚出道的时候偏偏。[UNKNOWN] 一唱歌就轻了。[UNKNOWN] 你若成风。[UNKNOWN] 一笑为谎言。[UNKNOWN] 我的小乖乖你的样子太可爱。[UNKNOWN] 追你的男生每个都超级厉害。[UNKNOWN] 我正在考虑怎么损害害羞的  (💬 mua(x13) / 问号(x7) / 你是对的(x4) / 盯盯(x3) / 少女祈祷(x3))
+[34m] 🔥 [UNKNOWN] 我这样下去要怎么办怎么办今天。[UNKNOWN] 又酸我不是抱没没有。[UNKNOWN] 超大的好斯如送你热死可不可。[UNKNOWN] 我我山边我想看谁不想看你。[UNKNOWN] 飞飞我。[UNKNOWN] 化成雨花。[UNKNOWN] 我不要想千千年呼花。[UNKNOWN] 想和你调战感情的  (💬 盯盯(x6) / 你是对的(x3) / 呆呆(x3) / 娘念(x3) / 问号(x3))
+[34m] 🔥 [UNKNOWN] 恰恰想带你回家。[UNKNOWN] 见妈妈你若化成风。[UNKNOWN] 嗯哼我化化成云。[UNKNOWN] 嗯哼我化化成边。[UNKNOWN] 我化化成蝴。[UNKNOWN] 叶若。[UNKNOWN] 化成成悠悠。[UNKNOWN] 我化化成雨。[UNKNOWN] 嗯哼爱爱在眉眉。[UNKNOWN] 嗯我化化成成嗯  (💬 问号(x7) / 盯盯(x5) / 呆呆(x3) / 惊呆(x3) / 你是对的(x3))
+[34m] 🔥 [UNKNOWN] 海我壶酒。[UNKNOWN] 茶你你间一壶清酒。[UNKNOWN] 江水悠悠我心悠悠酒。[UNKNOWN] 感情江雨风哈。[UNKNOWN] 化成雨嗯。[UNKNOWN] 哼早已化家的好子。[UNKNOWN] 愿子间起发了会你说呗。[UNKNOWN] 哎有你的心情。[UNKNOWN] 左右我的情绪  (💬 mua(x21) / 盯盯(x12) / 问号(x6) / 你是对的(x4) / mua呢)
+[35m] 🔥 [UNKNOWN] 虽然有些问题真的很难搞定。[UNKNOWN] 我还是充满信心啊。[UNKNOWN] 穿着假发。[UNKNOWN] 我不要三千纪面呼唤。[UNKNOWN] 想和你跳出弹琴的。[UNKNOWN] 恰恰想带你回家见爸妈。[UNKNOWN] 你这话绽风。[UNKNOWN] 我幻化着鱼嗷嗷守护你。[UNKNOWN] 身边  (💬 mua(x23) / 盯盯(x16) / 问号(x6) / 你是对的(x4) / 娘念(x4))
+[35m] 🔥 [UNKNOWN] 一笑为红颜。[UNKNOWN] 你说话绽放好。[UNKNOWN] 缓缓化成雨。[UNKNOWN] 嗯爱锁在眉间。[UNKNOWN] 似绪往幸福告别。[UNKNOWN] 不要装哭在在上班。[UNKNOWN] 我不收你的礼物。[UNKNOWN] 只享受一点的星座。[UNKNOWN] 前辈五千米。[UNKNOWN] 不不公主别磨蹭的像胖叔叔  (💬 mua(x23) / 盯盯(x13) / 嘟嘟嘟(x6) / 问号(x5) / 你是对的(x3))
+[35m] 🔥 [UNKNOWN] 有压力也要顶住。[UNKNOWN] 坚持自己的道路坚决付出。[UNKNOWN] 随时准备自我颠覆。[UNKNOWN] 这一首有点复古。[UNKNOWN] 踩着黑发的鼓点。[UNKNOWN] 陪你跳恰恰舞。[UNKNOWN] 嘟。[UNKNOWN] 嘟。[UNKNOWN] 嘟。[UNKNOWN] 你若化成  (💬 盯盯(x10) / 问号(x6) / 嘟嘟嘟(x6) / 凝视(x4) / 少女祈祷(x4))
+[37m] 🔥 [UNKNOWN] 花千语爱锁在眉间。[UNKNOWN] 似水往幸福凋年。[UNKNOWN] 这也是下面听了啊。[UNKNOWN] 大哥听了半个多小时啊。[UNKNOWN] 那段rap不行了。[UNKNOWN] 谢谢心度余常的喜欢。[UNKNOWN] 你喜欢你的时间。[UNKNOWN] 这就养吗。[UNKNOWN] 这是笑什么  (💬 盯盯(x14) / mua(x10) / 少女祈祷 / 好歌多唱 / 舒服了)
+[37m] 🔥 [UNKNOWN] 今天是学歌啊。[UNKNOWN] 拼了半个小时  (💬 盯盯(x13) / 好歌多唱 / 懂你 / 流汗 / 没事)
+[38m] ▫️ [UNKNOWN] 就这样期待的我们。[UNKNOWN] 傻命平的愿望。[UNKNOWN] 锁进黑眼睛。[UNKNOWN] 你一样的月光怎么看得。[UNKNOWN] 我越来满月星花你的伤。[UNKNOWN] 最亲手的头发。[UNKNOWN] 今生指引我孤单的放下啊。[UNKNOWN] 一样的的人方怎么撤不了。[UNKNOWN] 未来的星状是就这样吧  (💬 惊呆 / 呆呆 / 少女祈祷 / 莴苣你真会啊 / 不赖)
+[39m] 🔥 [UNKNOWN] 他很矮。[UNKNOWN] 自由的路不可。[UNKNOWN] 就这样阻到了我们。[UNKNOWN] 的。[UNKNOWN] 不再  (💬 球球你啦 / 笑牛魔 / 你是对的 / 她真不一样了 / 招了)
+[41m] 🔥 [UNKNOWN] 一样的月光。[UNKNOWN] 其实看得我越是我。[UNKNOWN] 你怎么的下最真实的回忆。[UNKNOWN] 都是提醒我失去的不是的声音耶。[UNKNOWN] 月光你的笑。[UNKNOWN] 悲伤。[UNKNOWN] 会来吗。[UNKNOWN] 我不会呀。[UNKNOWN] 哼。[UNKNOWN] 的去  (💬 盯盯(x11) / 问号(x9) / 呆呆(x4) / 你是对的 / 哦耶✌)
+[41m] 🔥 [UNKNOWN] 想疯狂我的大餐。[UNKNOWN] 我曾啥呀怎么跳。[UNKNOWN] 我们回来帮我看爱。[UNKNOWN] 嗯我听个。[UNKNOWN] 听一首孙尚香。[UNKNOWN] 嗯嗯。[UNKNOWN] 我收起当我。[UNKNOWN] 我无愧无愧此生不重写。[UNKNOWN] 我有一夜提督免喷泉啊。[UNKNOWN] 嗯嗯  (💬 盯盯(x9) / 问号(x7) / 真好听(x4) / 好听的🔑(x4) / 好听好听(x3))
+[44m] 🔥 [UNKNOWN] 贪恋了木他过期了。[UNKNOWN] 咋这样谁的不美。[UNKNOWN] 小水的肚里多雨愿下雨。[UNKNOWN] 你相遇。[UNKNOWN] 是那天那年。[UNKNOWN] 你说的永远的烟火的人间。[UNKNOWN] 不舍得。[UNKNOWN] 你们看要的什么爱我不我是想我说。[UNKNOWN] 好难啊  (💬 盯盯(x6) / 你是对的(x6) / 惊呆(x4) / 招了 / 莴苣，还真是)
+[45m] 🔥 [UNKNOWN] 滚下放。[UNKNOWN] 亲爱的 那不是爱情。[UNKNOWN] 听会儿。[UNKNOWN] 遇到困难睡大觉。[UNKNOWN] 这个就不是熟不熟的。[UNKNOWN] 这个中间的副歌段我。[UNKNOWN] 还听过挺多遍的那唱不了就唱不了。[UNKNOWN] 我肚子没力气啊。[UNKNOWN] 我肚子没力气啊  (💬 你是对的(x13) / 盯盯(x6) / 惊呆(x5) / 招了(x4) / 凝视(x3))
+[46m] 🔥 [UNKNOWN] 没吃饭呢我我早上还真没吃饭。[UNKNOWN] 我的高压锅里的牛腩还没好呢。[UNKNOWN] 牛腩没吃。[UNKNOWN] 我总感觉很。[UNKNOWN] 我心想旋转木马。[UNKNOWN] 脑海海里转都听出现的仙女。[UNKNOWN] 你带我好的的场景。[UNKNOWN] 我并不是。[UNKNOWN] 我的妈呀唱歌好累  (💬 你是对的(x6) / 问号(x4) / onp(x3) / 盯盯(x3) / 招了)
+[48m] 🔥 [UNKNOWN] 我去我不管了我要去。[UNKNOWN] 然后高压锅里面的。[UNKNOWN] 牛腩盛一碗碗就过来  (💬 盯盯(x12) / 你是对的(x5) / 呆呆(x5) / 问号(x4) / 招了)
+[50m] 🔥 [UNKNOWN] 你妈我又回来了。[UNKNOWN] 情海荡荡当当的。[UNKNOWN] 教室里。[UNKNOWN] 那台风琴叮咚叮咚叮咚。[UNKNOWN] 教室里那台风琴叮咚叮咚叮咚。[UNKNOWN] 当现你对我好的。[UNKNOWN] 你说过千万放手就散。[UNKNOWN] 吃口肉  (💬 妈妈(x12) / 盯盯(x9) / 问号(x9) / 你是对的(x6) / 招了)
+[53m] 🔥 [UNKNOWN] 不是。[UNKNOWN] 沉默一。[UNKNOWN] 但。[UNKNOWN] 亲爱的那并不是你。[UNKNOWN] 已经了。[UNKNOWN] 爆吃这一锅。[UNKNOWN] 嗯。[UNKNOWN] 直播。[UNKNOWN] 没法播呗。[UNKNOWN] 月光嘛等一下啊。[UNKNOWN] 老师。[UNKNOWN] 一天  (💬 盯盯(x8) / 嚼嚼嚼(x4) / 轻哼(x3) / 你是对的 / 呆呆)
+[54m] 🔥 [UNKNOWN] 偶月啊等一下啊。[UNKNOWN] 少葱加葱少蒜。[UNKNOWN] 多牛叉我不敢想了。[UNKNOWN] 是哈基米系术正名的钢蹦至说  (💬 盯盯 / 呆呆 / 我觉得小粉螈就不会说妈妈炖的肉不好吃 / 不是月光 就是月 老师 / 不好吃还吃得这么香)
+[57m] ▫️ [UNKNOWN] 最的在你离开的那个情夕。[UNKNOWN] 谁都在你离开的那个清晨清晨。[UNKNOWN] 谁能让全世界拥有  (💬 盯盯(x5) / 是买一送一的古茗不 / 惊呆 / 湖北只有武汉有一点点好像... / 一点点有品)
+[60m] ▫️ [UNKNOWN] 我确实我确实唱弱会比较舒服一点。[UNKNOWN] 那个叫什么  (💬 盯盯(x11) / 虚虚的唱 / 招了 / 没有肚子 / 暗示太瘦了)
+[62m] ▫️ [UNKNOWN] 天哪我都没有想到  (💬 盯盯(x10) / 偷看中 / 不行也没办法 / 也是一种天赋呀 / 中气不足说)
+[63m] ▫️ [UNKNOWN] 我又要去拿充电器了  (💬 盯盯(x7) / 小米(x4) / 炸毛(x3) / 每日充电器 / 偷看中)
+[64m] ▫️ [UNKNOWN] 风。[UNKNOWN] 苍凉苍凉随潮汐孤独生长。[UNKNOWN] 我的信仰。[UNKNOWN] 坚定的路。[UNKNOWN] 一腔热水想起我。[UNKNOWN] 独塞喝完年的钢蹦老妈怎么感觉。[UNKNOWN] 每年的十二月总有不错的桃花源。[UNKNOWN] 城市滴答小巷滴答。[UNKNOWN] 好不容易是谁的歌  (💬 盯盯(x9) / 想看枝大堇💃🏻 / 轻哼)
+[68m] ▫️ [UNKNOWN] 我的心。[UNKNOWN] 卡标记的经纬。[UNKNOWN] 对不对。[UNKNOWN] 在你走后半途。[UNKNOWN] 你照亮我后却回手转身。[UNKNOWN] 时光该还给夜深。[UNKNOWN] 曾经的誓言。[UNKNOWN] 故事的阴晴缘去。[UNKNOWN] 你像是月亮忽然藏进云层  (💬 盯盯(x8) / 问号(x4) / 轻哼 / 不嘛不嘛 / 慢慢来吧)
+[72m] ▫️ [UNKNOWN] 我是。[UNKNOWN] 茶汤也是某个剃头学哥。[UNKNOWN] 你看这个歌词就是写给致敬的  (💬 盯盯(x14) / 你是对的(x3) / 你看这个歌词 就是给枝堇写的 / 少女祈祷 / 茶汤感觉适合你)
+[74m] ▫️ [UNKNOWN] 那遥远的南北方。[UNKNOWN] 回来过  (💬 盯盯(x5) / 这个唱过好几遍了吧 / 少女祈祷 / 印象里 / 这个也合适)
+[76m] ▫️ [UNKNOWN] 嗯忧郁。[UNKNOWN] 你别。[UNKNOWN] 你起来的心已是搁在桌上。[UNKNOWN] 十老家  (💬 盯盯(x5) / 问号(x3) / 呆呆 / 你是对的 / 惊呆)
+[78m] 🔥 [UNKNOWN] 我的很青春。[UNKNOWN] 也不是没伤痕。[UNKNOWN] 是明白爱是信仰的眼神。[UNKNOWN] 什么特征。[UNKNOWN] 人缘还是眼神。[UNKNOWN] 也不会预知爱不爱的可能。[UNKNOWN] 保持单身。[UNKNOWN] 忍不住又沉沦。[UNKNOWN] 兜着千字来去有谁苦等  (💬 你是对的(x36) / 喜多(x12) / 喜来乐(x6) / 问号(x4) / 说出你的故事)
+[79m] 🔥 [UNKNOWN] 人的一生。[UNKNOWN] 感情是旋转的。[UNKNOWN] 站到了最后诚心的就不分。[UNKNOWN] 有过竞争有过牺牲。[UNKNOWN] 被爱筛升过程。[UNKNOWN] 学会认真学会忠诚。[UNKNOWN] 是着残的永恒。[UNKNOWN] 懂得。[UNKNOWN] 我哭了你呢。[UNKNOWN] 我们  (💬 你是对的(x31) / 喜多(x12) / 我笑了(x7) / 呆呆(x3) / 我流汗了(x3))
+[79m] 🔥 [UNKNOWN] 进化成更好。[UNKNOWN] 我的清晨。[UNKNOWN] 我的一生。[UNKNOWN] 又推到旋转弯转到了最后。[UNKNOWN] 只剩你我每分。[UNKNOWN] 有过竞争有过牺牲。[UNKNOWN] 被爱筛选过程。[UNKNOWN] 学会认真学会忠诚暗示着。[UNKNOWN] 才能生存等待  (💬 你是对的(x13) / 我笑了(x6) / 我流汗了(x3) / 呆呆 / 笑嘻了)
+[81m] 🔥 [UNKNOWN] 啊呦啊嗯北阳让我们啊。[UNKNOWN] 进化成更好的人。[UNKNOWN] 哦哦。[UNKNOWN] 有过竞争。[UNKNOWN] 哎呦郭新生被爱筛选过程。[UNKNOWN] 学会认真学会忠诚是真。[UNKNOWN] 才能生存。[UNKNOWN] 懂得啊如何。[UNKNOWN] 得有哦我们。[UNKNOWN] 进化成更好的人  (💬 你是对的(x16) / 不嘛不嘛(x5) / 不难受(x3) / 招了(x3) / 惊呆(x3))
+[82m] 🔥 [UNKNOWN] 懂得。[UNKNOWN] 懂得。[UNKNOWN] 有何必让我们。[UNKNOWN] 进化成更好的人。[UNKNOWN] 嗯哼。[UNKNOWN] 进化成更好的人。[UNKNOWN] 进化成更好的人。[UNKNOWN] 人生难逃睡一觉。[UNKNOWN] 明天的事儿明天下扯。[UNKNOWN] 我不去我就绕到骂我  (💬 你是对的(x9) / 盯盯(x4) / 惊呆(x3) / 喜多 / 呆呆)
+[84m] ▫️ [UNKNOWN] 想说的话能说就说。[UNKNOWN] 能说就说相说的事能走就路。[UNKNOWN] 我人生没有太多太度得我觉得真的太。[UNKNOWN] 天才了这么大的小事。[UNKNOWN] 别把自己来折磨。[UNKNOWN] 人生难免会经历坎坎坷坷。[UNKNOWN] 我到圣前必有路。[UNKNOWN] 我也有快乐最难得  (💬 你是对的(x23) / 流汗(x3) / 轻哼 / 问号 / 说出心里话了)
+[84m] 🔥 [UNKNOWN] 偷偷的慢活生活。[UNKNOWN] 想让我施说我笑着一笔带过。[UNKNOWN] 人生难免会堆积起起落落。[UNKNOWN] 这真的这谁编的。[UNKNOWN] 这连名带姓不会呀。[UNKNOWN] 我泪洒现场都像AKUMA的SC。[UNKNOWN] 太阳是黄的我。[UNKNOWN] 心里头我看的片儿  (💬 你是对的(x10) / 盯盯(x7) / 偷看中 / 呆呆 / 这歌不是xfy专用曲吗 枝堇打我要掏钱)
+[86m] 🔥 [UNKNOWN] 也是黄的那几个杨媚做错什么。[UNKNOWN] 他们口中自反了头窃时间。[UNKNOWN] 我现在想扯开。[UNKNOWN] 我想扯开这句话。[UNKNOWN] 总之一顿。[UNKNOWN] 总之一串帽好总比那个好。[UNKNOWN] 达到了就行。[UNKNOWN] 像是种是。[UNKNOWN] 才被你提起  (💬 问号(x28) / 少看点(x6) / ？？？(x5) / 你是对的(x4) / 招了(x3))
+[87m] 🔥 [UNKNOWN] 等待谁嗯嗯。[UNKNOWN] 谎称是友谊却疏远的。[UNKNOWN] 谢谢你啊。[UNKNOWN] 走你是在等  (💬 招了(x4) / 你是对的 / 想哭就哭吧 / 凝视 / dnys)
+[90m] ▫️ [UNKNOWN] 最后的默契。[UNKNOWN] 感觉在浸泡的有点等。[UNKNOWN] 谁这么有品。[UNKNOWN] 我觉得下雨的时候就该开门子像。[UNKNOWN] 我要把你活活气死的。[UNKNOWN] 刚蹦那我得推荐一下阿恋。[UNKNOWN] 你听见下雨的声音了。[UNKNOWN] 好。[UNKNOWN] 对没人做double  (💬 问号(x9) / 难说(x5) / 你是对的(x4) / 来点(x3) / 招了(x3))
+[91m] 🔥 [UNKNOWN] 的缸帮我分享分享。[UNKNOWN] 好。[UNKNOWN] 你们看的可定是比我多。[UNKNOWN] 谁这么有品。[UNKNOWN] 他听一下这世界那么多人。[UNKNOWN] 这是世界有那好多人。[UNKNOWN] 这悠场。[UNKNOWN] 脚步声熙攘。[UNKNOWN] 力量。[UNKNOWN] 身旁的那么蹉脱  (💬 难说(x9) / 问号(x6) / 你是对的 / 盯盯 / ？[热])
+[93m] ▫️ [UNKNOWN] 不想  (💬 呆呆(x9) / 盯盯(x7) / 凝视 / 你是对的 / 是她吗)
+[94m] 🔥 [UNKNOWN] 晚风中烧。[UNKNOWN] 一阵。[UNKNOWN] 从前。[UNKNOWN] 你这种选。[UNKNOWN] 不见。[UNKNOWN] 月光中。[UNKNOWN] 一瞬情。[UNKNOWN] 身旁那么多人的世界。[UNKNOWN] 不不想。[UNKNOWN] 不想想眼中。[UNKNOWN] 西装就在吗  (💬 性感了(x8) / 盯盯(x7) / 不嘛不嘛(x6) / 真哭了？(x4) / 真哭啦(x4))
+[95m] 🔥 [UNKNOWN] 无法。[UNKNOWN] 伤心。[UNKNOWN] 是i know的窗。[UNKNOWN] 可是他不舍。[UNKNOWN] 不想。[UNKNOWN] 这世界有那那个人。[UNKNOWN] 活在我。[UNKNOWN] 飞扬。[UNKNOWN] 在泪水里。[UNKNOWN] 潜 常让我。[UNKNOWN] 下那想出声  (💬 不嘛不嘛(x6) / 球球你啦(x6) / 呆呆(x6) / 你是对的(x5) / ？？？(x3))
+[96m] 🔥 [UNKNOWN] 突然说面吓死你们。[UNKNOWN] 我去哎。[UNKNOWN] 哎清华清扬哥。[UNKNOWN] 氢化氢氧根。[UNKNOWN] 我没搜辞职信。[UNKNOWN] 他自己跳下来的这首歌。[UNKNOWN] 下面正好是辞职信。[UNKNOWN] 哇塞你知道吗。[UNKNOWN] 你知道吗。[UNKNOWN] 我去你知道吗  (💬 -30(x31) / 你是对的(x20) / 盯盯(x7) / 呆呆(x6) / onp(x6))
+[96m] 🔥 [UNKNOWN] 这这首歌下面正好是辞时线。[UNKNOWN] 你唱吗。[UNKNOWN] 自觉心里两行曲弓。[UNKNOWN] 还是这的一种。[UNKNOWN] 你看到了吗。[UNKNOWN] 嗯哼。[UNKNOWN] 不是哈哈。[UNKNOWN] 啊你知道吗。[UNKNOWN] 以后是对离开吗。[UNKNOWN] 他  (💬 -30(x45) / 你是对的(x7) / 够巧(x5) / 盯盯(x4) / onp(x3))
+[97m] 🔥 [UNKNOWN] 难道你真的预言未来。[UNKNOWN] 这个世界不对劲了。[UNKNOWN] 黑木我靠。[UNKNOWN] 宇宙不住风吹吹下。[UNKNOWN] 过去这也太巧了。[UNKNOWN] 从前不敢做的boss。[UNKNOWN] 我操你们是不是误会了什么呀。[UNKNOWN] 左手下身右走。[UNKNOWN] 也许吧人总有逃不掉的痛  (💬 -30(x12) / 够巧(x5) / 盯盯(x3) / 你是对的 / 流汗)
+[98m] 🔥 [UNKNOWN] 做个借口也没自由。[UNKNOWN] 下日装周刷刷笑口。[UNKNOWN] 不是啊。[UNKNOWN] 最知。[UNKNOWN] 什么想他呀。[UNKNOWN] 妈呀妈呀谁的。[UNKNOWN] 其实由于我唱歌太难听了。[UNKNOWN] 你们扎啤吧真的。[UNKNOWN] 你们这个扎皮吧。[UNKNOWN] 真的呀  (💬 你是对的(x14) / 问号(x8) / 盯盯(x7) / 她在和谁说话(x6) / 是他吗(x4))
+[99m] 🔥 [UNKNOWN] 你们没有发现我。[UNKNOWN] 我去我这个不解释清楚。[UNKNOWN] 我就没招了。[UNKNOWN] 你们有没有发现。[UNKNOWN] 我在一开始的时候。[UNKNOWN] 说自己唱歌好难听。[UNKNOWN] 我就很伤心了吗。[UNKNOWN] 有差评吧。[UNKNOWN] 你很叉皮吧  (💬 你是对的(x26) / 你扎啤吧(x6) / 问号(x5) / 盯盯(x5) / 我信了(x5))
+[100m] 🔥 [UNKNOWN] 闹吗。[UNKNOWN] 真的呀。[UNKNOWN] 我又只剩一天。[UNKNOWN] 呵可呵。[UNKNOWN] 漂亮的让我面红的可爱女神。[UNKNOWN] 如心的。[UNKNOWN] 当然当然当然再加上那几首苦情歌。[UNKNOWN] 实在是太苦情了。[UNKNOWN] 真的很有感觉。[UNKNOWN] 你们不觉得吗  (💬 你是对的(x14) / 😅(x3) / 闹麻了 / 盯盯 / 我分不清啊我真的分不清)
+[101m] 🔥 [UNKNOWN] 特别是莫文蔚的那首歌。[UNKNOWN] 谁不哭。[UNKNOWN] 哎呀。[UNKNOWN] 什么叫我已经不能共情了。[UNKNOWN] 我好伤心。[UNKNOWN] 所有直升机想要。[UNKNOWN] 有去想要。[UNKNOWN] 融化在一起融化在。[UNKNOWN] 我每天每天每天在想想。[UNKNOWN] 想象着你这样的甜蜜人  (💬 你是对的(x26) / 呆呆(x5) / 呃呃(x4) / 盯盯(x3) / 有故事)
+[102m] 🔥 [UNKNOWN] 本来很有感觉的。[UNKNOWN] 你骂我两句没感觉了。[UNKNOWN] 我只是不想让大家。[UNKNOWN] 带入这个伤心的份了呀。[UNKNOWN] 伤心的事让自己一个人承受就好了。[UNKNOWN] 坏的人。[UNKNOWN] 又骂我。[UNKNOWN] 扎皮谢爱尔独方秘兽的舰长。[UNKNOWN] 谢谢呢  (💬 你是对的(x28) / 呆呆(x6) / 盯盯(x6) / 恨也迷人(x5) / 小心枝堇的大车送xfy去二刺螈。。)
+[102m] 🔥 [UNKNOWN] 谢谢呢。[UNKNOWN] 与人共情。[UNKNOWN] 我恨你们我恨你们。[UNKNOWN] 只有我要坚全。[UNKNOWN] 老两个人。[UNKNOWN] 我心疼的可爱。[UNKNOWN] 本来要哭哭的你来个黄片。[UNKNOWN] 这谁绷得住。[UNKNOWN] 哎。[UNKNOWN] 哎。[UNKNOWN] 黄片怎么办  (💬 你是对的(x13) / 恨也迷人(x5) / 盯盯(x3) / 呆呆(x3) / 扎啤女人)
+[103m] 🔥 [UNKNOWN] 你们没看过。[UNKNOWN] 谢清话七想哥的么么头谢谢。[UNKNOWN] 何似在人间的念念小林念念。[UNKNOWN] 谢谢蜂蜜的喜欢你。[UNKNOWN] 喜欢你谢谢蜂蜜的么么头。[UNKNOWN] 谢谢你呢。[UNKNOWN] 嗯嗯。[UNKNOWN] 呃苦橙啊点个苦橙来一首。[UNKNOWN] 苦橙什么歌啊  (💬 盯盯(x15) / 你是对的(x8) / 问号(x7) / 羞死了(x6) / 没看过(x5))
+[104m] 🔥 [UNKNOWN] 谁的苦禅。[UNKNOWN] 读下color大家在点歌催眠剂。[UNKNOWN] 说你被诉出了钢蹦前面还在说命。[UNKNOWN] 现在突然开始可爱女人在暗示什么。[UNKNOWN] 我不好说明示啊。[UNKNOWN] 明示头像空打KK的SC。[UNKNOWN] 天歌苦城。[UNKNOWN] 不像树下红愿不得跟风  (💬 盯盯(x15) / 你是对的(x10) / 杀杀杀 / 喜好多 / 羞活了)
+[104m] 🔥 [UNKNOWN] 昨天看过他开车。[UNKNOWN] 怎么还有人敢骂他的。[UNKNOWN] 太勇敢了。[UNKNOWN] 读下AKUMA的这些前夫。[UNKNOWN] 眼神了也逃不开的宿命。[UNKNOWN] 你你怎么天天这样子你小心一点。[UNKNOWN] 你发SC太迎战了了不喜欢这种的。[UNKNOWN] 都下流量的钢蹦噎唱  (💬 你是对的(x15) / 盯盯(x14) / 招了 / 杀杀杀 / 确实可爱)
+[104m] 🔥 [UNKNOWN] 你难过就下之夜的钢鹏午饭后。[UNKNOWN] 拼一场之夜之景的。[UNKNOWN] 雪歌会还是如此惬意。[UNKNOWN] 感觉吃的饭都不烧心了。[UNKNOWN] 吃什么饭这么烧心。[UNKNOWN] 大家都看作品吧。[UNKNOWN] 心开我去这么苦情。[UNKNOWN] 忧余的承受。[UNKNOWN] 表里不一的检查难道也有错  (💬 你是对的(x15) / 盯盯(x9) / 杀杀杀 / 杀！杀！杀！ / sc咋这么坏)
+[106m] 🔥 [UNKNOWN] 我只是不愿意一直妥协。[UNKNOWN] 没心到覆手。[UNKNOWN] 像合不住的苦着。[UNKNOWN] 难道注定他别搞笑啦。[UNKNOWN] 熟悉的嗯。[UNKNOWN] 唉为什么奶茶只能点两杯。[UNKNOWN] 我的另一杯茉莉奶绿不对。[UNKNOWN] 我的另一杯苹果茉莉绿已经凉掉了  (💬 问号(x10) / 奶绿(x9) / 懂你意思(x6) / dnys(x4) / 盯盯(x3))
+[106m] 🔥 [UNKNOWN] 还要进微波炉里加热一下。[UNKNOWN] 我神。[UNKNOWN] 了的飞奔。[UNKNOWN] 上点一杯他不配送啊。[UNKNOWN] 你们能不能别那么敏感。[UNKNOWN] 我这要咬你们了。[UNKNOWN] 我真揍你们你好。[UNKNOWN] 气死了大多冲动。[UNKNOWN] 哇真的气死了  (💬 问号(x11) / 奶绿(x8) / 懂你意思(x7) / 呆呆(x7) / 你是对的(x6))
+[107m] 🔥 [UNKNOWN] 不会 山楂果果的笑容。[UNKNOWN] 就留给他们礼貌的对我。[UNKNOWN] 嗯。[UNKNOWN] 我也知道我并不算承熟。[UNKNOWN] 也更渴望能有风雨的承受。[UNKNOWN] 生惑只能自己结果和最低的疼痛。[UNKNOWN] 其实我也知道我是有些懦弱。[UNKNOWN] 流离你不愿回的坚强  (💬 你是对的(x11) / 盯盯(x9) / 再打哭了(x5) / 呆呆(x4) / 问号)
+[108m] 🔥 [UNKNOWN] 难道也有错。[UNKNOWN] 我只是不愿意。[UNKNOWN] 凸显内心都付不想声塞不住。[UNKNOWN] 不成。[UNKNOWN] 难道主注定就。[UNKNOWN] 不如。[UNKNOWN] 关头。[UNKNOWN] 谁的自拥有。[UNKNOWN] 哎。[UNKNOWN] 是你地球。[UNKNOWN] 为什么 为什么我在流眼泪呀  (💬 你是对的(x11) / 问号(x5) / 呃呃 / 喜来乐 / 呆呆)
+[109m] 🔥 [UNKNOWN] 嗯。[UNKNOWN] 不是真的。[UNKNOWN] 为什么会不留言泪。[UNKNOWN] 我是受不了了。[UNKNOWN] 你们能不能别再发许多弹幕了的。[UNKNOWN] 是的活不思。[UNKNOWN] 嗯。[UNKNOWN] 一艘极行戏作着。[UNKNOWN] 嗯。[UNKNOWN] 哎呀我许多我许多我许多  (💬 你是对的(x19) / 喜多(x11) / 想他了(x9) / 我发誓不再为任何一个女人流汗黄豆，可那天的枝堇还是让我汗花了妆😅😅😅(x7) / 性感了(x5))
+[110m] 🔥 [UNKNOWN] 这一。[UNKNOWN] did点。[UNKNOWN] 激情无暗是在失落的沙漠中掩埋。[UNKNOWN] 我刚才我我靠是的分之一。[UNKNOWN] 你妈。[UNKNOWN] 刚刚好变成爱。[UNKNOWN] 然后悄悄的又精彩。[UNKNOWN] 不一定的再乖的角色。[UNKNOWN] 还真是。[UNKNOWN] 雨一滴滴汗滴滴好变  (💬 你是对的(x16) / 喜多(x7) / 盯盯 / 不喜多 / 轻哼)
+[112m] ▫️ [UNKNOWN] 火中掩埋不我干脆不不管  (💬 少女祈祷(x3) / 盯盯(x3) / 。。。 / 呆呆 / 你是对的)
+[113m] 🔥 [UNKNOWN] 我的天哪看直播间VRDVUV直播间。[UNKNOWN] 怎么搞这么忧郁。[UNKNOWN] 当。[UNKNOWN] 嗯。[UNKNOWN] 我不犹豫了我不犹豫了。[UNKNOWN] 嗯嗯。[UNKNOWN] 可我没有。[UNKNOWN] 你哪儿没好。[UNKNOWN] 你没有太搞笑了。[UNKNOWN] 哒跳跳向前跳跳砰咚  (💬 你是对的(x20) / 你真是一点国摇不听啊 / 不嘛不嘛 / 😭😭😭 / 凝视)
+[116m] ▫️ [UNKNOWN] 哦。[UNKNOWN] 虽然说听摇滚已经够耗了。[UNKNOWN] 一杯够吗。[UNKNOWN] 是什么意思啊。[UNKNOWN] 什么是谁呀。[UNKNOWN] 我说是我又想扇你们了。[UNKNOWN] 荔枝是什么一首歌吗。[UNKNOWN] 嗯嗯荔枝也很。[UNKNOWN] 我就说这种歌名儿起什么桃子啊  (💬 盯盯(x6) / 你是对的(x6) / 😅😅😅 / 问号 / 家暴女)
+[117m] 🔥 [UNKNOWN] 荔枝啊龙眼啊。[UNKNOWN] 橙子啊。[UNKNOWN] 这种水润多汁的。[UNKNOWN] 它就有问题它就是一种暗示。[UNKNOWN] 你看又开始拨开我吧。[UNKNOWN] 你看这歌词一拉。[UNKNOWN] 什么写进我肌肤。[UNKNOWN] 哎呦什么你看你看你看是不是。[UNKNOWN] 什么荔枝桃子  (💬 问号(x16) / 你是对的(x12) / 鬼脑(x6) / 羞死了(x6) / 黑话(x4))
+[118m] 🔥 [UNKNOWN] 什么龙眼什么一个。[UNKNOWN] 你看。[UNKNOWN] what这。[UNKNOWN] 什么写进我肌肤起伏的脉络。[UNKNOWN] 什么暗号只能够被你说。[UNKNOWN] 你看我一眼我都没听过这首歌。[UNKNOWN] 我真的一眼猜到歌词是什么。[UNKNOWN] 你的指尖。[UNKNOWN] 拨开我把拨开粗糙的表面  (💬 问号(x12) / 你是对的(x9) / 羞死了(x8) / 鬼脑(x4) / 羞活了(x4))
+[118m] 🔥 [UNKNOWN] 那个桃子也是接拨开我吧。[UNKNOWN] 拨开我吧。[UNKNOWN] 播什么呀。[UNKNOWN] 不关东嗯you。[UNKNOWN] 不怪你双眼没看破。[UNKNOWN] 写进我肌肤起伏的脉络。[UNKNOWN] 安好只能够被你触摸。[UNKNOWN] 嗯看看歌词吗。[UNKNOWN] 看我说的对不对  (💬 你是对的(x8) / 问号(x6) / 羞活了(x4) / 羞死了(x4) / 偷看中)
+[118m] 🔥 [UNKNOWN] 你看你们不是能看到吗。[UNKNOWN] 从来记着 这点诱惑放过我。[UNKNOWN] 也就打了心脏经。[UNKNOWN] 你们看右下角。[UNKNOWN] 你的叛决是不是。[UNKNOWN] 褪去保护我的外壳。[UNKNOWN] 我能受。[UNKNOWN] 想你擦边。[UNKNOWN] 哎不是我觉得擦边儿  (💬 你是对的(x8) / ？？(x4) / ？？？(x4) / 盯盯(x3) / 招了)
+[119m] 🔥 [UNKNOWN] 它并并不是个个坏。[UNKNOWN] 先首先你要看怎么想。[UNKNOWN] 这也是一种艺术。[UNKNOWN] 我真的是这么觉得的。[UNKNOWN] 我我没在我没在搞笑。[UNKNOWN] 或者说是。[UNKNOWN] 串了。[UNKNOWN] 你的嘴。[UNKNOWN] 我还觉得吃掉我吧。[UNKNOWN] 爱是优雅的  (💬 盯盯(x11) / 你是对的(x6) / ？？(x4) / ？？？(x4) / 香合规)
+[119m] 🔥 [UNKNOWN] 不是不。[UNKNOWN] 是这样子的不是这样子的。[UNKNOWN] 娶你我就不。[UNKNOWN] 唉我真服了很。[UNKNOWN] 不管你双眼没看我感觉我还好吧。[UNKNOWN] 我不玩我不玩我不玩。[UNKNOWN] 我只是觉得喜欢。[UNKNOWN] 这个是很正常的事情。[UNKNOWN] 刚好只能够被你触摸  (💬 盯盯(x15) / 你是对的(x7) / 枝堇的引导我很怕(x3) / 问号 / 枝堇！你个香合规女！)
+[120m] 🔥 [UNKNOWN] 比玫瑰更鲜红。[UNKNOWN] 但是它需要一点克制。[UNKNOWN] 那和自我就自私下的欣赏。[UNKNOWN] 记着。[UNKNOWN] 需要一点克制啊。[UNKNOWN] 克制啊大家。[UNKNOWN] 这很正常的事情。[UNKNOWN] 但需要克制啊说你们的。[UNKNOWN] 你会在我腐烂之前所说不学  (💬 盯盯(x13) / 你是对的(x7) / 枝堇的引导我很怕(x3) / dnys / 枝堇！你个香合规女！)
+[120m] 🔥 [UNKNOWN] 变成。[UNKNOWN] 我是。[UNKNOWN] 一种。[UNKNOWN] 买。[UNKNOWN] 不是。[UNKNOWN] 谁渴望童话。[UNKNOWN] 我克制吧我很克制啊。[UNKNOWN] 我还不克制啊。[UNKNOWN] 为何你双眼没看破呢。[UNKNOWN] 当我失手还不够失落。[UNKNOWN] 秘密存在是为了泄露  (💬 盯盯(x4) / 你是对的(x3) / 枝堇的引导我很怕 / 问号 / 造黄桃了)
+[121m] 🔥 [UNKNOWN] 才找个借口能交出我。[UNKNOWN] 白云有闪那的残的天生不欢心。[UNKNOWN] 山有火放过。[UNKNOWN] 的心从未降落。[UNKNOWN] 雪人根本都挺有品的。[UNKNOWN] 说实话。[UNKNOWN] 一定是很精挑细选的点歌吧。[UNKNOWN] 玩会儿小手机啊。[UNKNOWN] 回流回流  (💬 盯盯(x4) / 那得来首JJ的《无法克制》了 / 4i女 / 流汗了枝姐 / 看出来压抑了)
+[122m] 🔥 [UNKNOWN] 嗯大头。[UNKNOWN] 把我甩耍惨了。[UNKNOWN] 她就喜欢万青点歌山水万金。[UNKNOWN] 你还记得他。[UNKNOWN] 独下痴。[UNKNOWN] 锦城。[UNKNOWN] 早上直播。[UNKNOWN] 还有我上班迟到的SC景小景小妹。[UNKNOWN] 如果是你愿意帮。[UNKNOWN] 小品员挡下诛仙剑吗  (💬 盯盯(x12) / 你是对的(x6) / 不要听这个，我要流眼泪了😭(x3) / 标志(x3) / 表之)
+[123m] 🔥 [UNKNOWN] 点歌一串PV号读下贺汉宁的SC。[UNKNOWN] 看一看饿制了。[UNKNOWN] 但我选择勾勾的无法克制哦。[UNKNOWN] Akuma的SC联手匆匆那年。[UNKNOWN] 只好。[UNKNOWN] 爱失去了你怕送少命再。[UNKNOWN] 回我的爱。[UNKNOWN] 终究会失在回忆的那刻  (💬 你是对的(x7) / 盯盯(x5) / 逆天id / 你还是忘不了她 / 标志)
+[125m] 🔥 [UNKNOWN] 哎呦我心来。[UNKNOWN] 你们。[UNKNOWN] 你们都在憋着啊。[UNKNOWN] 一二三四。[UNKNOWN] 六七。[UNKNOWN] 八。[UNKNOWN] 我们骗实他。[UNKNOWN] 贴纸没有存在电脑里面哎。[UNKNOWN] 再会。[UNKNOWN] 我心还在。[UNKNOWN] 我晚上干什么  (💬 问号(x7) / 不嘛不嘛(x6) / 盯盯(x6) / 你是对的(x6) / 数数可自用(x4))
+[126m] ▫️ [UNKNOWN] 会不会。[UNKNOWN] 嗯嗯。[UNKNOWN] 锦中月接待SC。[UNKNOWN] 锦姐能带元再考一次八哥吗。[UNKNOWN] 退后。[UNKNOWN] 平静一下。[UNKNOWN] 八老师。[UNKNOWN] 班老师不在这个软件上。[UNKNOWN] 离开你以后  (💬 问号(x5) / 我们不是儿听歌么 我们不是娘吧（ / 呆呆 / 流汗 / 又玉玉了)
+[129m] ▫️ [UNKNOWN] 我知道我们都没有错  (💬 不难受(x3) / 盯盯 / 是她吗 / 唉😔（猛吸一大口空杯子） / 女人叹气声)
+[130m] 🔥 [UNKNOWN] 听到了吗。[UNKNOWN] 却。[UNKNOWN] 这样吗。[UNKNOWN] 我叫呢国丽。[UNKNOWN] 的错。[UNKNOWN] 只是忘了怎么配好的。[UNKNOWN] 我知道我们都没有错。[UNKNOWN] 把我的镜子点播。[UNKNOWN] 小圆贴纸拖过来。[UNKNOWN] 嗯当啊。[UNKNOWN] 看得清吗  (💬 你是对的(x14) / （女人吸管声）(x3) / 够堇 / 听到了 / ok)
+[132m] 🔥 [UNKNOWN] 好他妈可爱呀。[UNKNOWN] 简直卡哇伊呀。[UNKNOWN] 啊简直卡哇伊呀。[UNKNOWN] 我们钢贝儿不点歌啊。[UNKNOWN] 我们钢贝儿点歌的话。[UNKNOWN] SSC点歌怎么办。[UNKNOWN] 会先钢本不点歌。[UNKNOWN] 然后后来名白SC后烈的点歌大运动。[UNKNOWN] 开始来首雅俗共赏的万庆的大  (💬 你是对的(x10) / 树脂(x8) / 挡歌词了(x5) / 爆了(x5) / 看得清(x4))
+[132m] 🔥 [UNKNOWN] 十岁胸口。[UNKNOWN] 两歌词啦。[UNKNOWN] 哦我看看啊。[UNKNOWN] 大只猫。[UNKNOWN] 这么可爱日去余生。[UNKNOWN] 胸口一。[UNKNOWN] 无所。[UNKNOWN] 这个看着还是太像大肥鱼了。[UNKNOWN] 短发。[UNKNOWN] 什么妹妹头。[UNKNOWN] 嗯  (💬 盯盯(x7) / 爆了(x6) / 你是对的(x4) / -2(x3) / bbv了)
+[134m] 🔥 [UNKNOWN] 来点双马味。[UNKNOWN] 肥胖的城市。[UNKNOWN] 抬头看着己。[UNKNOWN] 弯曲。[UNKNOWN] 被梦笼罩。[UNKNOWN] 自由。[UNKNOWN] 真的吗。[UNKNOWN] 我平常直播都不看自己的。[UNKNOWN] 可信小粉员一筹。[UNKNOWN] 认了认了。[UNKNOWN] 点点影子好吗  (💬 你是对的(x13) / 盯盯(x6) / 公主切(x4) / 呆呆(x3) / 问号(x3))
+[135m] 🔥 [UNKNOWN] 暂是拜托了。[UNKNOWN] 为啥这个声音就这么高啊。[UNKNOWN] 平常都是不看的。[UNKNOWN] 哈。[UNKNOWN] 电动熄灭我。[UNKNOWN] 当荡。[UNKNOWN] 谢贺阳小雨的捏捏小脸捏呢。[UNKNOWN] 没小本人的钢泵  (💬 盯盯(x12) / 感觉你是那种高中的时候拿个小镜子能照一节课的女生(x3) / 你是对的 / 偷看中 / 流汗)
+[140m] 🔥 [UNKNOWN] 你现在想到万青已经不是万万了了。[UNKNOWN] 你现在想到万青是他喜欢的万青了。[UNKNOWN] 你知道吗。[UNKNOWN] 你完蛋了无面过海浮。[UNKNOWN] 哈。[UNKNOWN] 哭吧哭吧。[UNKNOWN] 已经彻底完蛋了。[UNKNOWN] 你知道吗。[UNKNOWN] 种下花精灵  (💬 问号(x11) / 你是对的 / ？？？ / onp / 少女祈祷)
+[141m] ▫️ [UNKNOWN] 他与你共存等等  (💬 少女祈祷 / 你是对的 / 一颗巨石按在胸口了 / 烙印了属于是 / 突然的黄桃)
+[142m] 🔥 [UNKNOWN] 我的沧桑。[UNKNOWN] 你再怎么样。[UNKNOWN] 我好好想知道怎么养啊。[UNKNOWN] 教教我怎么养。[UNKNOWN] 吧哒。[UNKNOWN] 可淡的。[UNKNOWN] 等。[UNKNOWN] 期待你的下次光临 Ok ok。[UNKNOWN] 下一首。[UNKNOWN] 嗯情情哦  (💬 盯盯(x12) / 😅😅 / 嘎嘎嘎嘎 / 你是对的 / 呼吸一下)
+[143m] 🔥 [UNKNOWN] KK你上班迟到了。[UNKNOWN] 这个谢谢。[UNKNOWN] 等一下诛仙剑的这个。[UNKNOWN] 我好想上厕所。[UNKNOWN] 我能上厕所吗。[UNKNOWN] 还在想你的辟谣。[UNKNOWN] 小凡。[UNKNOWN] 你在古井中到底看到了什么。[UNKNOWN] 不过是。[UNKNOWN] 又苦的痛楚  (💬 问号(x9) / 你是对的(x8) / 盯盯(x4) / 憋着(x4) / 去吧(x3))
+[144m] 🔥 [UNKNOWN] 但是我走了的话。[UNKNOWN] 我就没有听歌。[UNKNOWN] 我先把歌关了我再去好吗。[UNKNOWN] 我都去了上厕的时候去。[UNKNOWN] 马上马上回来下载广告时间。[UNKNOWN] 拜拜  (💬 盯盯(x15) / 你是对的(x9) / 干杯(x5) / 没关麦(x3) / ？？？)
+[146m] 🔥 [UNKNOWN] 等缘南的救赎。[UNKNOWN] 你池中的碧瑶我回来了。[UNKNOWN] 我来救你了。[UNKNOWN] 撕裂后缘分。[UNKNOWN] 清楚。[UNKNOWN] 人生其实。[UNKNOWN] 我怎么陪着人。[UNKNOWN] 说难过当。[UNKNOWN] 正颠沛之情。[UNKNOWN] 怎么。[UNKNOWN] 解走的  (💬 没洗手(x8) / 问号(x6) / 盯盯(x4) / 你是？(x4) / 你是枝小凡？(x4))
+[146m] 🔥 [UNKNOWN] 我是否。[UNKNOWN] 哎我一向不会选择说实话。[UNKNOWN] 以我虚弱。[UNKNOWN] 手机站中间啊。[UNKNOWN] 提恤入过眼选了。[UNKNOWN] 这怎么选呢。[UNKNOWN] 我觉得都挺好的呀只为情过。[UNKNOWN] 真的我真幸运啊。[UNKNOWN] 不。[UNKNOWN] 没了  (💬 盯盯(x7) / 我不信(x3) / 不信 / 😅😅😅 / [星绘·沐春灼华 应援装扮_何意味])
+[148m] 🔥 [UNKNOWN] 可能感情线写的比较好了。[UNKNOWN] 所以大家都会想说。[UNKNOWN] 哪个哪个更好一点。[UNKNOWN] 但其实都挺好的呀。[UNKNOWN] 哼。[UNKNOWN] 怎么办呢。[UNKNOWN] 灵魂。[UNKNOWN] 要活的爱感着门。[UNKNOWN] 关不住了。[UNKNOWN] 嗯哼疯  (💬 盯盯(x7) / 你是对的 / 北京下雪了枝姐 / 呜呜呜~ / 问号)
+[149m] 🔥 [UNKNOWN] 哼走开哈。[UNKNOWN] 我。[UNKNOWN] 一片可笑的皮肤。[UNKNOWN] 也无法隔只不停唱跑。[UNKNOWN] 唉是吗。[UNKNOWN] 不穿羽绒服好。[UNKNOWN] 火柴人联盟。[UNKNOWN] 夏天真假的我我冻死了。[UNKNOWN] 我现在还要穿着毛绒衣服呢。[UNKNOWN] 我也是看着四季认真  (💬 问号(x4) / 盯盯(x3) / ？？？ / 哼啥 / 招了)
+[151m] 🔥 [UNKNOWN] 不问你一片高笑的皮肤。[UNKNOWN] 也无法克制不停触碰总。[UNKNOWN] 一生爱然后都oh法。[UNKNOWN] 反正不是在乎。[UNKNOWN] 公式链铁是什么意思啊。[UNKNOWN] 炼铁是什么。[UNKNOWN] 等到地球毁灭了。[UNKNOWN] 嗯嗯。[UNKNOWN] 勾勾老师  (💬 极寒末日降临(x5) / 盯盯(x3) / 冷空气来了吧 / 28 / 热熟了)
+[152m] 🔥 [UNKNOWN] 哎勾勾老师唱歌真好听我。[UNKNOWN] 说实话真的。[UNKNOWN] 这太难了。[UNKNOWN] 快很美好我有血肉。[UNKNOWN] 嗯一个星期经过一年四季太酷了。[UNKNOWN] 你匆匆那年。[UNKNOWN] 匆匆那年我们匆匆。[UNKNOWN] 过了期天。[UNKNOWN] 又想了你们又想了  (💬 盯盯(x8) / 堇姐只有我知道你最爱的末世要来了吗(x3) / 惊呆 / 是她吗 / 高温然后低温)
+[153m] 🔥 [UNKNOWN] 想他了叹气  (💬 盯盯(x6) / 是她吗 / 呆呆 / 问号 / 典型的j孝子思维)
+[154m] 🔥 [UNKNOWN] 你们怎么知道我在玩小手机啊。[UNKNOWN] 如果再见不。[UNKNOWN] 你怎么知道。[UNKNOWN] 啊。[UNKNOWN] 被发现了。[UNKNOWN] 低头这么明显吗。[UNKNOWN] 不是我在回调试老师的消息。[UNKNOWN] 我不是故意的。[UNKNOWN] 我在回老师消息。[UNKNOWN] 他给我调了三个滤镜  (💬 你是对的(x31) / 盯盯(x13) / 每天下播都是手机没电(x4) / 直播真好做啊直播真好做啊(x4) / 呆呆(x3))
+[155m] 🔥 [UNKNOWN] 我想让我学。[UNKNOWN] 好心虚。[UNKNOWN] 匆匆那年我们经过太少。[UNKNOWN] 十年真爱的我去吓死我了。[UNKNOWN] 可以抬头弹幕圈是在玩手机。[UNKNOWN] 人间那有。[UNKNOWN] 嗯。[UNKNOWN] 吓死我了十分伤爱情。[UNKNOWN] 我这两天的毕竟都是那老石条的  (💬 你是对的(x14) / 盯盯(x10) / 炸毛(x4) / 我信了(x3) / 呆呆(x3))
+[155m] 🔥 [UNKNOWN] 虽然很贵但是挺好看的。[UNKNOWN] 我觉得雨水沾一定。[UNKNOWN] 春风也一样被吹进凝固的照片。[UNKNOWN] 不怪每一个人才能完成爱一片。[UNKNOWN] 现在知道害怕了。[UNKNOWN] 我看匆匆那年的时候。[UNKNOWN] 后来发现我的青春果然很普通啊。[UNKNOWN] 镊子的SC正长幅四季长幅不够八套  (💬 呆呆(x4) / 炸毛(x3) / 盯盯 / 蛮好看的 / 和同期学点好的)
+[157m] 🔥 [UNKNOWN] 而在昨天。[UNKNOWN] 黄源已经到了第九框黄道了。[UNKNOWN] 还在正。[UNKNOWN] 哈西米洗漱正面的。[UNKNOWN] 这些点歌一个人想着一个人。[UNKNOWN] 想到那个对我很好的高中女同学了。[UNKNOWN] 准备好好珍惜他。[UNKNOWN] 这不行。[UNKNOWN] 是不是那个什么哦哈吉姆哦不对  (💬 问号(x11) / 你是对的(x4) / 盯盯(x3) / 大部分人都是普通的 / 喝茶)
+[157m] 🔥 [UNKNOWN] 一个人想着一个人。[UNKNOWN] 小哦曾佩慈的。[UNKNOWN] 孙佩慈老师唱歌好好听。[UNKNOWN] 你离。[UNKNOWN] 那一天你离开的那一天。[UNKNOWN] 时间最适合小孩子看的青春电影。[UNKNOWN] 我说实话我觉得匆匆那年跟。[UNKNOWN] 小时代就是最适合小孩子看的电影  (💬 问号(x13) / 你是对的(x9) / 盯盯 / 还真是 / ？？)
+[158m] 🔥 [UNKNOWN] 小孩子指的是多少。[UNKNOWN] 就四十岁十四十五岁。[UNKNOWN] 这么小。[UNKNOWN] 脑子还没长好的时候。[UNKNOWN] 就最容易被骗了。[UNKNOWN] 我却。[UNKNOWN] 你真的到了十六七八岁的时候。[UNKNOWN] 天在那里上从从早六六。[UNKNOWN] 早早上点半就要起床  (💬 你是对的(x17) / 问号(x6) / 还真是(x3) / 😅😅😅 / 招了)
+[158m] 🔥 [UNKNOWN] 然后上到晚上十点。[UNKNOWN] 哇还有心还有心思青春呢。[UNKNOWN] 我一直都认为。[UNKNOWN] 现在也在认为。[UNKNOWN] 我觉得。[UNKNOWN] 哎。[UNKNOWN] 我其实刚出道的时候不知道有没有。[UNKNOWN] 一直跟过来的小粉员有没有听过。[UNKNOWN] 我就是刚出道的时候说  (💬 你是对的(x11) / 问号(x7) / 盯盯(x5) / 惊呆(x4) / 还真是)
+[159m] 🔥 [UNKNOWN] 我觉得人的脑子就是没有长好的。[UNKNOWN] 你在当下的决定。[UNKNOWN] 其实。[UNKNOWN] 有时候只是当下的相伴。[UNKNOWN] 一定要听大人说什么。[UNKNOWN] 当是吧。[UNKNOWN] 都是事情来不及。[UNKNOWN] 我刚刚出道的时候。[UNKNOWN] 就是说我觉得其实二十多岁  (💬 盯盯(x12) / 问号(x5) / 惊呆(x4) / 我觉得17岁的枝堇就不会这么想。。 / dnys)
+[159m] 🔥 [UNKNOWN] 的时候脑子都没有账号太多。[UNKNOWN] 没有建立确确认那什么的。[UNKNOWN] 三国实现做的伤。[UNKNOWN] 现在转换了吗。[UNKNOWN] 我现在也没有账号。[UNKNOWN] 忘却。[UNKNOWN] 人的话。[UNKNOWN] 谁的眼。[UNKNOWN] 我现在我现在唯一讲好的  (💬 盯盯(x9) / 呆呆 / 问号 / 你是对的 / 现在长好了吗)
+[160m] 🔥 [UNKNOWN] 就是我知道我一。[UNKNOWN] 我知道我需要什么。[UNKNOWN] 眼角的泪长一辈子。[UNKNOWN] 长一辈子就长一辈子吧。[UNKNOWN] 那些年打去天塌地裂。[UNKNOWN] 你的单单位  (💬 盯盯 / 看了你昨天开车 相信你没长好了 / 陪一个没长好 / 永远18岁 / 还会有长好的那一天吗)
+[161m] ▫️ [UNKNOWN] 你这两个color老师。[UNKNOWN] 是吗。[UNKNOWN] 哦是哭哭啊。[UNKNOWN] 哭的太艺术了。[UNKNOWN] 啊哭了很艺术。[UNKNOWN] 本还正在编的院子。[UNKNOWN] 名校本人的。[UNKNOWN] SC装饰艺术装置艺术好听的。[UNKNOWN] 我一向我从小到大  (💬 ；；(x22) / 你是对的(x10) / 是哭哭 / ； ； / dnys)
+[163m] ▫️ [UNKNOWN] 一一种是跟她一样非常的强势的。[UNKNOWN] 所以说不会跟精神小妹成为朋友。[UNKNOWN] 也不是那种就是那种很顺从的人。[UNKNOWN] 我靠我就是那种。[UNKNOWN] 唉你们听过那个故事吗。[UNKNOWN] 就是吃了一碗面。[UNKNOWN] 然后。[UNKNOWN] 大包子的那个那个新闻哈  (💬 盯盯(x9) / 你好懂(x7) / 还真是(x3) / 你说的好详细我好怕 / 所以说你懂事)
+[164m] 🔥 [UNKNOWN] 好像是会忽然。[UNKNOWN] 我觉得他们应该是。[UNKNOWN] 不太敢不太敢惹我这种老实人的。[UNKNOWN] 嗯热面嘘。[UNKNOWN] 就放肆。[UNKNOWN] 共后人偏。[UNKNOWN] 我其实一直是个无神论者。[UNKNOWN] 啊这首歌好叫魂啊。[UNKNOWN] 但是身边一直有人会告诉我说  (💬 问号(x14) / 你是对的(x7) / 招了(x6) / 哈人(x6) / 惊呆(x4))
+[166m] 🔥 [UNKNOWN] 就是他小时候什么什么什么。[UNKNOWN] 小时候怎么怎么了。[UNKNOWN] 然后叫了一个。[UNKNOWN] 什么婆然后来叫叫魂他就好了。[UNKNOWN] 就是很奇怪。[UNKNOWN] 真的有这种事情在发生吗。[UNKNOWN] 我当时当时其实也是。[UNKNOWN] 处于一个半信不信的状态  (💬 问号(x6) / 盯盯(x4) / 神婆(x3) / 信则有不信则无 / 装神弄鬼)
+[166m] 🔥 [UNKNOWN] 但就是这不是有时候。[UNKNOWN] 是吧就是就我是不信的。[UNKNOWN] 但是身边人一直告诉我有。[UNKNOWN] 那我就半信半疑。[UNKNOWN] 但是其实我是不信的。[UNKNOWN] 但是你告诉我。[UNKNOWN] 你告诉我有我就信了。[UNKNOWN] 就好多这种说法。[UNKNOWN] 你也不知道这个告诉你的人  (💬 神婆(x3) / 盯盯(x3) / 装神弄鬼 / 呃呃 / 你是对的)
+[166m] 🔥 [UNKNOWN] 他说的是真的还是假的。[UNKNOWN] 焚琴祝鹤。[UNKNOWN] 我说白了。[UNKNOWN] 神神谱的福祉其实退上天哈  (💬 呆呆 / 盯盯 / 我说白了神婆的符纸其实是退烧贴 / 有人会请来叫魂但有没有用就不知道 / 试过，感觉没用)
+[168m] 🔥 [UNKNOWN] 多谢港粉之井小姐上班的能专心点。[UNKNOWN] 是吗。[UNKNOWN] 不借钱只给钱。[UNKNOWN] 我也借过钱。[UNKNOWN] 哎呀我又不是天天。[UNKNOWN] 哎呀好好闹啊真的。[UNKNOWN] 我我的我的是这样子的。[UNKNOWN] 我觉得帮别人是可以帮一两次的。[UNKNOWN] 为什么不帮呢  (💬 盯盯(x15) / 树脂(x10) / 难说(x7) / 你是对的(x4) / 私皮怎么说?私皮怎么说?私皮怎么说?私皮怎么说?)
+[168m] 🔥 [UNKNOWN] 如果他需要的话。[UNKNOWN] 我不是那种傻逼。[UNKNOWN] 我天帮别人我天傻。[UNKNOWN] 我不是那种傻逼真的。[UNKNOWN] 你们把我太想的太傻逼了。[UNKNOWN] 哒。[UNKNOWN] 嗯嗯。[UNKNOWN] 等。[UNKNOWN] 哈还在辱骂我。[UNKNOWN] 羞辱我的智力呀  (💬 难说(x11) / 树脂(x10) / 你是对的(x8) / 盯盯(x7) / 智力没问题(x6))
+[169m] 🔥 [UNKNOWN] 我的智力可以被羞辱。[UNKNOWN] 真的我觉得我的智力可以被羞辱。[UNKNOWN] 你在但是我觉得我的。[UNKNOWN] 行为处置是很正常的。[UNKNOWN] 活的更是而你不听我也不爱唱。[UNKNOWN] 牢记服你我想着你心。[UNKNOWN] 我这么废柴男儿知矣。[UNKNOWN] 不在千里  (💬 你是对的(x6) / 智力没问题(x5) / 问号(x4) / 盯盯(x4) / 难说(x4))
+[169m] 🔥 [UNKNOWN] 不理。[UNKNOWN] 愿您也有个好心静  (💬 盯盯(x9) / 你是对的 / 别这么说自己 / 不好说 / 难说)
+[170m] 🔥 [UNKNOWN] 基本上是全存着了还是少了。[UNKNOWN] 我又是一个没有什么。[UNKNOWN] 说特别大的物语的人遥远。[UNKNOWN] 对不对。[UNKNOWN] 天花了钱就是约稿上了。[UNKNOWN] 没事儿吃沙沙线。[UNKNOWN] 惬意啊。[UNKNOWN] 惬老们老everything。[UNKNOWN] 哒  (💬 好女人(x8) / 盯盯(x4) / 呆呆(x3) / 放纵的生活？ / 还好没那么多白月光)
+[171m] ▫️ [UNKNOWN] 很你问爱开开始扩散。[UNKNOWN] 我们连接了。[UNKNOWN] 嗯好好攒钱干什么钱。[UNKNOWN] 哒啊谁变更了。[UNKNOWN] 嗯。[UNKNOWN] 请给我爱的视频。[UNKNOWN] 音乐钢蹦今今天哎呀。[UNKNOWN] 今天钢蹦不听歌。[UNKNOWN] 对不起对不起。[UNKNOWN] 最爱白烂的钢蹦  (💬 盯盯(x7) / 呆呆 / 贤惠好女人 / 还好没那么多白月光 / 沙县什么时候进化)
+[172m] 🔥 [UNKNOWN] 晚上去干什么。[UNKNOWN] 晚上去干什么。[UNKNOWN] 休息空打KD的SC啊。[UNKNOWN] 真是真是。[UNKNOWN] 那个谁的歌送一下。[UNKNOWN] 嗯到此为止。[UNKNOWN] 又是肥哥我。[UNKNOWN] 把自己唱歌的时候。[UNKNOWN] 我真的不知道。[UNKNOWN] 什么叫哪种音色是吃香的呀  (💬 -2(x12) / 盯盯(x10) / 菲戈(x3) / 炸毛 / 哈哈哈哈)
+[174m] 🔥 [UNKNOWN] 却把原谅的权利。[UNKNOWN] 当成啊从此。[UNKNOWN] 此为止。[UNKNOWN] 害羞一个。[UNKNOWN] 还有这弹幕啊哎呦。[UNKNOWN] 真的是。[UNKNOWN] 哎呦。[UNKNOWN] 彼此。[UNKNOWN] 是不是多大了。[UNKNOWN] 别的。[UNKNOWN] 哎呀行了行了行了  (💬 盯盯(x14) / 你是对的(x12) / 夸美了(x5) / 你这种(x4) / xfy就考吧(x4))
+[175m] 🔥 [UNKNOWN] 行了的是你嗯给我。[UNKNOWN] 提词。[UNKNOWN] 我们的情寂寞变变成两个层。[UNKNOWN] 嗯让。[UNKNOWN] 我自言自语。[UNKNOWN] 你是他们老所。[UNKNOWN] 不是嗯哎呦。[UNKNOWN] 旁观你的故事。[UNKNOWN] 需要怎么调试。[UNKNOWN] 不再做爱情的污点  (💬 你是对的(x9) / 夸美了(x5) / 盯盯(x4) / 呆呆(x3) / xfy就考吧(x3))
+[175m] ▫️ [UNKNOWN] 从今以后  (💬 盯盯 / 大大方方信 / 不经夸 / 对这个全是考子的直播间绝望了🙄 / 好考的直播间)
+[176m] ▫️ [UNKNOWN] 汗水挂在左别迷茫。[UNKNOWN] 他们唱歌为什么这么松弛啊。[UNKNOWN] 又在笑流程。[UNKNOWN] 三四千的。[UNKNOWN] 我的心跳。[UNKNOWN] 喝丑了。[UNKNOWN] 真闹真的人群在生锈 不重要。[UNKNOWN] 飞出了。[UNKNOWN] 唱菩萨的鸟。[UNKNOWN] 约定好别回头放任  (💬 盯盯(x8) / 🙃🙃🙃 / 问号 / 装松弛呢 / 嗓子有力气（)
+[178m] ▫️ [UNKNOWN] 你的  (💬 盯盯(x7) / 呆呆(x3) / 😴😴😴(x3) / xxbl / 你听他假声 在压缩就好了)
+[179m] 🔥 [UNKNOWN] 你说的。[UNKNOWN] 是否想也。[UNKNOWN] 两个人这样唱跟。[UNKNOWN] 轻唱的有什么区别啊。[UNKNOWN] 说实话。[UNKNOWN] 跟我来吧。[UNKNOWN] 在漆黑的隧道做两钻石上。[UNKNOWN] 你看不到的就同。[UNKNOWN] 我讲。[UNKNOWN] 我没有  (💬 问号(x14) / 盯盯(x3) / 你是对的(x3) / 呆呆 / onp)
+[179m] 🔥 [UNKNOWN] 我没有没有没有。[UNKNOWN] 当。[UNKNOWN] 这是为什啊  (💬 问号 / onp / 你的鬼脑又开始了 / 你好压抑 / 你是对的)
+[183m] ▫️ [UNKNOWN] 那个时候唱歌是不是都这个味道  (💬 盯盯(x5) / 偷看中 / 够老 / 李翊君唱的吗 / 情深深雨蒙蒙的感觉)
+[184m] ▫️ [UNKNOWN] 鄙人。[UNKNOWN] 醉的远。[UNKNOWN] 你做  (💬 盯盯(x7) / 你是对的(x6) / 性感了(x3) / 性感(x3) / 凝视)
+[187m] ▫️ [UNKNOWN] 在某某档综艺什么的。[UNKNOWN] 嗯嗯的多爱。[UNKNOWN] 我再也不要再也终于了委屈自己。[UNKNOWN] 一瞬间烦恼烦恼烦恼全忘掉。[UNKNOWN] 地球摔掉翅要越跳越高。[UNKNOWN] 四十一  (💬 盯盯(x7) / 轻哼 / 你是对的 / 跑男那时候火了一次 / 多摇晃啊)
+[190m] 🔥 [UNKNOWN] 哈。[UNKNOWN] 过来下麻将。[UNKNOWN] 我刚帮老公可否不点歌。[UNKNOWN] 可以给他亲亲吗。[UNKNOWN] 我给你们亲亲小粉人哇亲。[UNKNOWN] 一个。[UNKNOWN] 清晨的钢蹦空空白。[UNKNOWN] 你是不是被和谐了。[UNKNOWN] 困在雨季了没的钢蹦进小姐  (💬 mua(x34) / 盯盯(x10) / 炸毛(x5) / xxbl(x5) / 少女祈祷(x4))
+[190m] 🔥 [UNKNOWN] 今天好持久。[UNKNOWN] 我去。[UNKNOWN] 我服了。[UNKNOWN] 短的时候也夸你吗。[UNKNOWN] 谢谢家的棉花糖。[UNKNOWN] 谢谢你呀谢谢你呀。[UNKNOWN] 我错了谢谢你啊。[UNKNOWN] 我还想他也好好听啊。[UNKNOWN] 为什么。[UNKNOWN] 就我看了林多多老是唱歌这么好听  (💬 mua(x19) / xxbl(x14) / 盯盯(x11) / 问号(x3) / 妈妈(x3))
+[191m] 🔥 [UNKNOWN] 为什么完完。[UNKNOWN] 什么你你们妈好听。[UNKNOWN] 啊。[UNKNOWN] 让人泪水吐出的伤口。[UNKNOWN] 就让沉默。[UNKNOWN] 代替所有回答我。[UNKNOWN] 中下播五秒开始想念  (💬 xxbl(x11) / 问号(x4) / 不嘛不嘛(x4) / 妈妈(x4) / 盯盯(x3))
+[193m] ▫️ [UNKNOWN] 真的唱首歌我走了。[UNKNOWN] 我回首在你身边。[UNKNOWN] 用城堡坚决对抗万语千言。[UNKNOWN] 倘若这世间。[UNKNOWN] 一切都在无期得不了Yeah。[UNKNOWN] 我会用手中的线为你缝原。[UNKNOWN] 陪你看人山跃迁。[UNKNOWN] 陪你看沧海变迁。[UNKNOWN] 陪你一次又一页铺下回忆的诗篇  (💬 轻哼(x4) / 盯盯 / 喜欢呢 / 数值加机制合为一体的艺术品 / 别肘)
+[195m] 🔥 [UNKNOWN] 陪你将情节走谢陪你将情荒走遍。[UNKNOWN] 只因你渡得懂我。[UNKNOWN] 而你注定是我的心头血。[UNKNOWN] 这岁缘已是命中最美的相见。[UNKNOWN] 别恨甜笑容更适合你的。[UNKNOWN] 再一遍。[UNKNOWN] 记起从前的一滴一点。[UNKNOWN] 别怨我不不在身边  (💬 💜枝堇/💜\枝堇/💜\枝堇/💜\枝堇/💜\枝堇/💜\枝堇/💜\枝堇/💜(x3) / 球球你啦 / 这是螈 / 喜欢呢 / 别断气了)
+[195m] 🔥 [UNKNOWN] 记住我会在你的心里一年。[UNKNOWN] 当我把命运重叠。[UNKNOWN] 恍然大悟才发现。[UNKNOWN] 原来这世界我没刻意残缺。[UNKNOWN] 时间不停歇。[UNKNOWN] 仿佛落叶飞花。[UNKNOWN] 恍忽间。[UNKNOWN] 而你在这里就挥手的一切。[UNKNOWN] 陪你看梅海爱的人in你堵天命的劫  (💬 💜枝堇/💜\枝堇/💜\枝堇/💜\枝堇/💜\枝堇/💜\枝堇/💜\枝堇/💜(x3) / 喜欢呢 / 艹，这才是音乐😭艹，这才是音乐😭艹，这才是音乐😭 / 豪庭 / 少女祈祷)
+[196m] 🔥 [UNKNOWN] 陪你把我的思念。[UNKNOWN] 写成最后的邀解。[UNKNOWN] 陪你过的那些年。[UNKNOWN] 终究会化作岁远。[UNKNOWN] 记得我不曾后退在你心上。[UNKNOWN] 我想我也会用我的一切。[UNKNOWN] 换明天就算我不在里面。[UNKNOWN] 可你会明白我对你的样世不变  (💬 💜枝堇/💜\枝堇/💜\枝堇/💜\枝堇/💜\枝堇/💜\枝堇/💜\枝堇/💜(x3) / 少女祈祷 / 好听的🔑好听的🔑好听的🔑好听的🔑好听的🔑好听的🔑好听的🔑好听的🔑)
+[197m] 🔥 [UNKNOWN] 前世缘已是命中最美的向前。[UNKNOWN] 别很甜。[UNKNOWN] 笑容更适合你的背。[UNKNOWN] 再一遍。[UNKNOWN] 记起曾经。[UNKNOWN] 弟弟你你的。[UNKNOWN] 的不再身也。[UNKNOWN] 记住嗯会想你的心明天。[UNKNOWN] 你心间。[UNKNOWN] 行当谢  (💬 少女祈祷(x3) / 💜枝堇/💜\枝堇/💜\枝堇/💜\枝堇/💜\枝堇/💜\枝堇/💜\枝堇/💜 / 喜欢呢 / 全力堇 / 好听好听)
+[198m] 🔥 [UNKNOWN] 啊拜拜了拜拜了拜拜了。[UNKNOWN] 我去我播了好久了。[UNKNOWN] 我去。[UNKNOWN] 这是一场长达三个半小时的长客。[UNKNOWN] 谢BR四七幺队的撒花。[UNKNOWN] 谢谢啦谢谢氢化氢氧根的钢棒。[UNKNOWN] 哇宝宝你原来唱歌真好听。[UNKNOWN] 我们来重新认识一下吧  (💬 拜拜拜拜(x15) / 盯盯(x13) / 88(x3) / 白白 / 少女祈祷)
+[199m] 🔥 [UNKNOWN] 太好了。[UNKNOWN] 好了。[UNKNOWN] 走了走了走了走了走了。[UNKNOWN] 走了走了拜拜了。[UNKNOWN] 拜。[UNKNOWN] 的白人鱼原本。[UNKNOWN] 宇宙。[UNKNOWN] 喜丫爱别不冰冷的喜欢你。[UNKNOWN] 喜欢你谢JJWZG的喜欢你。[UNKNOWN] 喜欢你小丸子大白  (💬 拜拜拜拜(x13) / 盯盯(x10) / 88 / 白白 / 少女祈祷)
+[199m] 🔥 [UNKNOWN] 什么喜欢你喜欢你。[UNKNOWN] 谢贺瑶小雨的喜欢你。[UNKNOWN] 喜欢你谢周哈老的。[UNKNOWN] 喜欢你喜欢你。[UNKNOWN] 谢谢刀接谢WG的钢泵。[UNKNOWN] 慢慢翻翻到升指OVO的钢钢。[UNKNOWN] 还好听听下周见哦。[UNKNOWN] Color的SC好听的钥匙  (💬 拜拜拜拜(x11) / 盯盯(x6) / 少女祈祷(x3) / 拜拜呢。 / 喜欢呢)
+[199m] 🔥 [UNKNOWN] 今天剧情真的不一样了每日一交。[UNKNOWN] 谢谢。[UNKNOWN] SBORICA的根部。[UNKNOWN] 唱的最喜欢的女生的歌太好听哦。[UNKNOWN] 拜拜徐大姐拜拜。[UNKNOWN] 谢迷勒ter。[UNKNOWN] double的喜欢你。[UNKNOWN] 喜欢你谢谢镜的喜欢  (💬 拜拜拜拜(x10) / 盯盯(x9) / 喜欢呢(x5) / 少女祈祷 / 8888)
+[200m] 🔥 [UNKNOWN] 你喜欢你好拜拜。[UNKNOWN] 拜啦。[UNKNOWN] 雪哈精米洗数证明的喜欢你。[UNKNOWN] 喜欢你谢耶的最瑞的喜欢你。[UNKNOWN] 喜欢你谢血瓶叶鼓的。[UNKNOWN] 喜欢你喜欢你。[UNKNOWN] 谢心有灵犀的keitdc。[UNKNOWN] 心有灵犀碎的喜欢你。[UNKNOWN] 喜欢你谢九九三八的的蹦  (💬 mua(x23) / 拜拜拜拜(x11) / 盯盯(x9) / 呆呆(x5) / 喜欢呢(x4))
+[200m] 🔥 [UNKNOWN] 拜。[UNKNOWN] 拜会想你的朱大姐。[UNKNOWN] 拜喽。[UNKNOWN] 明天见哦明天见哦。[UNKNOWN] 明天见哦拜。[UNKNOWN] 晚上开心啊晚上开心了拜拜。[UNKNOWN] 拜。[UNKNOWN] 曾经的。[UNKNOWN] 飞。[UNKNOWN] 爱过就不算错过。[UNKNOWN] 最不  (💬 mua(x24) / 拜拜拜拜(x11) / 呆呆(x9) / 盯盯(x6) / 明天见(x4))
+[203m] ▫️ [UNKNOWN] 大家天天开心拜拜。[UNKNOWN] 拜拜  (💬 拜拜拜拜(x4) / 88 / 888 / 8888 / 88888)
