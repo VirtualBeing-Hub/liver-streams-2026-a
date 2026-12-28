@@ -1,0 +1,42 @@
+## Highlight
+
+【摘要】(保留率: 前35%热度 + 10%随机)
+---
+【参与者】计划参与: 无
+【参与者】实际出声: 无
+【归属说明】名单不证明逐句身份；实际出声仅指音轨匹配，也可能来自被观看内容。UNKNOWN和匿名标签不可归给房主。
+---
+[0m] ▫️ [UNKNOWN] 怎么播了。[UNKNOWN] 私信回完之后就来了。[UNKNOWN] 听这个。[UNKNOWN] 谢谢米耶家的佩克下的比心。[UNKNOWN] 倒杯水。[UNKNOWN] 又是我最喜欢的脚台。[UNKNOWN] 应该声音还是ok的吧。[UNKNOWN] 应该不会太大吧。[UNKNOWN] 啊。[UNKNOWN] 不会吧  (💬 prpr(x8) / [UPOWER_1789460279_亲鼠你] / [区宝宝日常_打call] / 怎么醒这么早 / 今天好早啊)
+[5m] ▫️ [UNKNOWN] 这给我念了早知道不念了。[UNKNOWN] 又是一天不知道早台说什么了。[UNKNOWN] 那个人。[UNKNOWN] 双人成行我说感情。[UNKNOWN] 然后然后我说能改签吗。[UNKNOWN] 然后他就说好。[UNKNOWN] 他就说好。[UNKNOWN] 最近联动什么的也太多了。[UNKNOWN] 赶上明天了  (💬 啥意思(x9) / 呃呃(x3) / 大明星了(x3) / prpr / bbv了)
+[5m] 🔥 [UNKNOWN] 那我周三就改成唱歌了。[UNKNOWN] 荡期心满谁敢说荡期呢。[UNKNOWN] 居然没提前和姨姨说吗。[UNKNOWN] 我感觉是姨姨没有提前。[UNKNOWN] 我又提醒我。[UNKNOWN] 我还觉得是姨姨不提醒我呢。[UNKNOWN] 怎么到当天早上才。[UNKNOWN] 提醒我不要做周表了吗  (💬 呃呃(x10) / 啥意思(x4) / 大明星了(x3) / 都怪ee / [UPOWER_1789460279_挤一挤])
+[6m] 🔥 [UNKNOWN] 这个坏姐姐为什么不提醒我。[UNKNOWN] 好吧开玩笑。[UNKNOWN] 的开玩笑。[UNKNOWN] 的因为因为我的记忆出现混乱了。[UNKNOWN] 不过没关系我们换到明天。[UNKNOWN] 有点对不住依依了。[UNKNOWN] 但是得亏姨姨是那一种。[UNKNOWN] 有宽带。[UNKNOWN] 有宽大s  (💬 呃呃(x7) / 啥意思(x4) / 都怪ee / 原来是这样，都怪ee / 熟睡的老伴)
+[7m] 🔥 [UNKNOWN] 胸肩的人有宽大胸肩的人。[UNKNOWN] 所以我记得也是周二休息。[UNKNOWN] 如果周二玩的话。[UNKNOWN] 会被妨碍他休息了。[UNKNOWN] 都起来不许休加班天哪。[UNKNOWN] 复许起来都给我休不许加班。[UNKNOWN] 明年会定休周几不知道哦。[UNKNOWN] 非说的话也有可能是周五嘛  (💬 啥意思(x9) / 呃呃(x9) / prpr(x8) / 启动(x3) / 咋这样)
+[8m] 🔥 [UNKNOWN] 因为周五还是要上声乐课来着。[UNKNOWN] 小不好休吧。[UNKNOWN] 但是我还没想好。[UNKNOWN] 如果小明要定休的话。[UNKNOWN] 就会有点担心啊。[UNKNOWN] 一天看不到小米的话。[UNKNOWN] 小布兔会抓狂啊。[UNKNOWN] 小布兔应该会抓狂。[UNKNOWN] 会吗  (💬 呃呃(x16) / prpr(x5) / [UPOWER_1789460279_亲鼠你] / 哭哭 / 啥意思)
+[8m] 🔥 [UNKNOWN] 中午有盲盒活动哦。[UNKNOWN] 意思周五叫。[UNKNOWN] 你别掉浅夜里了。[UNKNOWN] 我先来我先来。[UNKNOWN] 明天你这是掉浅夜里了。[UNKNOWN] 就是因为中午有城堡。[UNKNOWN] 想天天都能见到。[UNKNOWN] 我懂你的意思。[UNKNOWN] 我会尽量每天都见到的  (💬 呃呃(x15) / 哭哭(x3) / [UPOWER_1789460279_亲鼠你](x3) / prpr / 上课那天休息，也相当于没休了)
+[8m] 🔥 [UNKNOWN] 定休也会肯定能好好休息的。[UNKNOWN] 定休可能放在下午的。[UNKNOWN] 其实没有那么多。[UNKNOWN] 其实没有这么多呢。[UNKNOWN] 想法吗。[UNKNOWN] 阿卡卡阿卡格。[UNKNOWN] 福度海寿表达上发的财赚的钱哦。[UNKNOWN] 那谢谢你。[UNKNOWN] 好多水呀  (💬 哭哭(x3) / [UPOWER_1789460279_亲鼠你](x3) / 呃呃 / 周五定休，城堡就很强壮了… / 想天天都能见到小弥)
+[9m] ▫️ [UNKNOWN] 小迷不喜欢呢希望。[UNKNOWN] 谢谢。[UNKNOWN] 游泳那年。[UNKNOWN] 今年一一过就迫不及待休息了。[UNKNOWN] 其实我个人还是挺。[UNKNOWN] 没关系因为很多人休息。[UNKNOWN] 别最后在九月玩手机。[UNKNOWN] 小明知道小岁文小栞空运外外卖吗。[UNKNOWN] 好像看到了看到火烧云嘛  (💬 [UPOWER_1789460279_亲鼠你](x5) / prpr(x4) / 啥意思 / 呃呃 / 没事，不播包出轨的)
+[14m] 🔥 [UNKNOWN] 看到了火烧云。[UNKNOWN] 火烧云。[UNKNOWN] 海底捞那个也挺美味的。[UNKNOWN] 输了吗。[UNKNOWN] 咱们输了吗。[UNKNOWN] 输给火少女。[UNKNOWN] 输什么都好只奏输给火少女。[UNKNOWN] 等一儿去带看看点男模。[UNKNOWN] 去火少女输什么点男  (💬 输了(x4) / 呃呃(x3) / 啥意思(x3) / 输了😭 / 咋这样)
+[15m] 🔥 [UNKNOWN] 啊啊哈哈。[UNKNOWN] 真的想。[UNKNOWN] 啊嗯哥。[UNKNOWN] 的手呢。[UNKNOWN] 好怂呢。[UNKNOWN] 啊好哈哈等等。[UNKNOWN] 啊。[UNKNOWN] 咋了啊  (💬 咋这样(x20) / 呃呃(x7) / 啥意思(x4) / 脸色不对了 / 尊嘟假嘟)
+[17m] ▫️ [UNKNOWN] 小明其实根本没有拜圈。[UNKNOWN] 哎也没有什么要这。[UNKNOWN] 也没有什么要得意吧。[UNKNOWN] 得育不是应该得到我吗。[UNKNOWN] 哦。[UNKNOWN] 错失先机。[UNKNOWN] 啊啊。[UNKNOWN] 盘姐的一大串没有了我哎没事。[UNKNOWN] 后发治不是这个  (💬 啥意思(x6) / [UPOWER_1789460279_亲鼠你] / 胡辣汤 / 小弥把自己空运过去就好了 / 老弥别在意你那个花心栞栞了 跟161在一起吧)
+[18m] 🔥 [UNKNOWN] 我很早我就是找他。[UNKNOWN] 我很少找他。[UNKNOWN] 我没回我呢。[UNKNOWN] 昨天凌晨就给他发。[UNKNOWN] 不是昨天是昨天。[UNKNOWN] 前天。[UNKNOWN] 前天吧这个算。[UNKNOWN] 前天晚上我给他发消息。[UNKNOWN] 才得到了回复你知道吗  (💬 咋这样(x13) / [UPOWER_1789460279_亲鼠你](x3) / 啥意思(x3) / 输了 / 小弥赢了还是输了)
+[19m] 🔥 [UNKNOWN] 什么萌萌菜的事情。[UNKNOWN] 昨衣服昨晚。[UNKNOWN] 衣服明月。[UNKNOWN] 昨晚去看看家一起吃火烧云。[UNKNOWN] 还给小岁打视频电话的话。[UNKNOWN] 小岁的火烧云会很好吃。[UNKNOWN] 金毛就外穿了。[UNKNOWN] 我头发本�就是这个颜色。[UNKNOWN] 我妈  (💬 咋这样(x8) / 啥意思(x5) / 呃呃 / 弥月你这么厚鼻音了 / 无人在意)
+[20m] 🔥 [UNKNOWN] 节奏吗。[UNKNOWN] 我有过节奏吗。[UNKNOWN] 我在想。[UNKNOWN] 哎我有过节奏吗。[UNKNOWN] 什么节奏。[UNKNOWN] 没有吗。[UNKNOWN] 你猜没有吧小明羊有什么节奏啊。[UNKNOWN] 你看。[UNKNOWN] 我觉得我没有。[UNKNOWN] 黄毛怎么拧  (💬 啥意思(x18) / 咋这样(x7) / [UPOWER_1789460279_失落](x3) / [UPOWER_1789460279_感谢] / 我觉得黄毛就不会这样....)
+[20m] 🔥 [UNKNOWN] 我的天哪不要说了。[UNKNOWN] 我不敢回报不要说。[UNKNOWN] 俺不是。[UNKNOWN] MC那叫节奏吗。[UNKNOWN] 那也不算节奏吧。[UNKNOWN] 晚上什么联动。[UNKNOWN] 晚上联动取消了。[UNKNOWN] 晚上联动取消了。[UNKNOWN] 都说啊极限吗。[UNKNOWN] 极限晚上联动取消了  (💬 咋这样(x12) / 啥意思(x11) / [UPOWER_1789460279_失落](x3) / [UPOWER_1789460279_亲鼠你] / 还是别有了)
+[21m] 🔥 [UNKNOWN] 对可能会挪到别的时间。[UNKNOWN] 两千人看迷睡觉也是很大的节奏。[UNKNOWN] 都在笑吧。[UNKNOWN] 今晚是虚度吗。[UNKNOWN] 应该是的本来啥联动。[UNKNOWN] 本来是那个这能说吗。[UNKNOWN] 反正本来就是一个。[UNKNOWN] 联杂谈的联动。[UNKNOWN] 会有海动联虚度不好  (💬 咋这样(x12) / 啥意思(x4) / [UPOWER_1789460279_iceb] / 早安小弥 / 那今晚是虚度吗)
+[21m] ▫️ [UNKNOWN] 跟前辈联动。[UNKNOWN] 二七七的前辈还是二零七的前辈。[UNKNOWN] 哎。[UNKNOWN] 等会儿已二世没看到的。[UNKNOWN] 小不兔已二世。[UNKNOWN] 倒杯水。[UNKNOWN] 滚吧。[UNKNOWN] 宝宝每次都是这个话。[UNKNOWN] 每次都是这个滚吧。[UNKNOWN] 宝宝  (💬 啥意思(x11) / 咋这样 / 是她吗 / 今天联动的放假了 / [UPOWER_1789460279_iceb])
+[23m] 🔥 [UNKNOWN] 揉眼睛。[UNKNOWN] 昨天晚上说不会早播是吗  (💬 8888 / prpr / 8888888 / 来吧宝宝 / [UPOWER_1789460279_失落])
+[25m] 🔥 [UNKNOWN] 叮个当个咚。[UNKNOWN] I love you love。[UNKNOWN] me。[UNKNOWN] We are best much。[UNKNOWN] We are best much。[UNKNOWN] 一二best much。[UNKNOWN] 小波托。[UNKNOWN] 你好。[UNKNOWN] 你爱弥月吗  (💬 prpr(x19) / [UPOWER_1789460279_亲鼠你](x11) / 啥意思(x4) / 呃呃(x4) / [UPOWER_1789460279_iceb](x3))
+[26m] 🔥 [UNKNOWN] 你不爱明月。[UNKNOWN] 音月也爱你。[UNKNOWN] 弥月在想你。[UNKNOWN] 弥月来直播。[UNKNOWN] 弥月在直播间等迷你去哪里了。[UNKNOWN] 哈什么SB这哪里SB的。[UNKNOWN] 逃出明月秀我去弥月秀吧。[UNKNOWN] 在弥月秀里面了吗。[UNKNOWN] 哼嗯  (💬 呃呃(x18) / prpr(x14) / [UPOWER_1789460279_亲鼠你](x10) / 娘养(x5) / [区宝宝日常_打call](x4))
+[26m] 🔥 [UNKNOWN] 你又在哪里。[UNKNOWN] 米小弥月米小月。[UNKNOWN] 你在哪里呢。[UNKNOWN] 在这三。[UNKNOWN] 在这只不见的你。[UNKNOWN] 你去哪里呀嘿。[UNKNOWN] 看直播看直播。[UNKNOWN] 看谁都不知道。[UNKNOWN] 看我吗。[UNKNOWN] 看他吧  (💬 呃呃(x8) / [UPOWER_1789460279_亲鼠你](x6) / [区宝宝日常_打call](x4) / [UPOWER_1789460279_喜多](x4) / 啥意思)
+[27m] 🔥 [UNKNOWN] 真的好伤心。[UNKNOWN] 谢木落初的冈本娘的又在养养在哪。[UNKNOWN] 这不是一个诉苦吗。[UNKNOWN] 一个诉苦。[UNKNOWN] 像我俩过我在的。[UNKNOWN] 刚论诈骗了说小明你。[UNKNOWN] 才诈骗呢。[UNKNOWN] 你才渣逼你才渣逼。[UNKNOWN] 你就是大渣逼  (💬 [UPOWER_1789460279_亲鼠你](x6) / 啥意思(x5) / 呃呃(x5) / zzz(x4) / [UPOWER_1789460279_喜多](x3))
+[27m] 🔥 [UNKNOWN] 渣。[UNKNOWN] 逼。[UNKNOWN] 已睡着。[UNKNOWN] 谢谢大好我的西枕帽的情书。[UNKNOWN] 真要。[UNKNOWN] 滚Z大家也要休息。[UNKNOWN] 好大家也要休息。[UNKNOWN] 好再说小明。[UNKNOWN] 现在现在现在现在情况真是要命了。[UNKNOWN] 哎  (💬 zzz(x12) / [UPOWER_1789460279_晚安](x12) / prpr(x5) / 啥意思(x3) / 弥睡速来(x3))
+[28m] 🔥 [UNKNOWN] 小明小明小明滚了。[UNKNOWN] 小迷就播一小会找不完。[UNKNOWN] 想不通会不会。[UNKNOWN] 会不会我开心了。[UNKNOWN] 这波小火。[UNKNOWN] 上机对的。[UNKNOWN] 你们觉得你们觉得像这样的。[UNKNOWN] 小明醒过来半个小时这样子播一下。[UNKNOWN] 是觉得想  (💬 prpr(x15) / [UPOWER_1789460279_亲鼠你](x5) / 丨吧宝宝(x3) / 咋这样(x3) / 哭哭(x3))
+[29m] 🔥 [UNKNOWN] no去休息呢。[UNKNOWN] 就是就播这么一点点。[UNKNOWN] 挺好摸。[UNKNOWN] 我在想会不会时间太短了。[UNKNOWN] 要不别复活了成。[UNKNOWN] 现在直接滚了快让更多人。[UNKNOWN] 一二四周表是晚上发。[UNKNOWN] 应该是晚上发的书。[UNKNOWN] 缠绵吗  (💬 prpr(x19) / [UPOWER_1789460279_亲鼠你](x4) / 8888888(x3) / 下午见宝宝(x3) / 888888)
+[29m] 🔥 [UNKNOWN] 吃谢谢。[UNKNOWN] 嗯没看到的一二四。[UNKNOWN] 那很多人一样死了。[UNKNOWN] 嗯爸爸大哥。[UNKNOWN] 嗯就下场了 你也是可爱的迷人。[UNKNOWN] 那就让大家一二四吧。[UNKNOWN] 小明歇谢存小明歇谢就一下。[UNKNOWN] 我下午再好好见好吗。[UNKNOWN] 下午再好好见面  (💬 prpr(x21) / 888888(x7) / 8888(x5) / 88888(x5) / [UPOWER_1789460279_亲鼠你](x5))
+[29m] 🔥 [UNKNOWN] 我们下午再见吧。[UNKNOWN] 我们下午再见好吗。[UNKNOWN] 下回再见。[UNKNOWN] 下回再见喽。[UNKNOWN] 拜拜哟。[UNKNOWN] 谢我爱吃水又汉堡的做的小猫。[UNKNOWN] 谢谢米达食堂之内的告白话束。[UNKNOWN] 阿里hello。[UNKNOWN] 咬手指  (💬 prpr(x16) / [UPOWER_1789460279_亲鼠你](x8) / 888888(x6) / 8888(x5) / [UPOWER_1789460279_晚安](x5))
+[30m] 🔥 [UNKNOWN] 好猪逼呀。[UNKNOWN] 谢谢别家的陪着下的喜欢你哟。[UNKNOWN] 谢谢银河漂流的喜欢你无情。[UNKNOWN] 谢谢五二零的舰长。[UNKNOWN] 谢谢祝你顺间跟工作顺利。[UNKNOWN] 有着一走走你你赖着不走了。[UNKNOWN] 会不会被踹走赖。[UNKNOWN] 着不走了呀  (💬 prpr(x19) / [UPOWER_1789460279_亲鼠你](x4) / 啥意思(x3) / 下午见宝宝 / 呃呃)
+[31m] 🔥 [UNKNOWN] 有一点饿有一点饿。[UNKNOWN] 有一点饿了想东东西有了。[UNKNOWN] 呢饿呢。[UNKNOWN] 哎呀我牛哎呀。[UNKNOWN] 赖着不走。[UNKNOWN] 这不走吗走。[UNKNOWN] 是神秘莫测的a的人气掉了。[UNKNOWN] 没事谢谢你的冷凝清响盒。[UNKNOWN] 嗯  (💬 prpr(x14) / 呃呃(x5) / [UPOWER_1789460279_亲鼠你](x4) / 黏住(x3) / 那就直播睡觉吧)
+[32m] 🔥 [UNKNOWN] 哎真想吃东西啊。[UNKNOWN] 嗯嗯是这样子我是这样想的。[UNKNOWN] 就是如果如果中午才吃东西的话。[UNKNOWN] 谢谢。[UNKNOWN] 谢谢春雨愁我的饭团。[UNKNOWN] 少吃点也得吃。[UNKNOWN] 知道了我会吃的。[UNKNOWN] 嗯我们就嗯就这个。[UNKNOWN] 小鸡啊  (💬 prpr(x4) / 咋这样 / 呃呃 / 小弥你再怎么养我都是白字 / 快丨宝宝)
+[33m] 🔥 [UNKNOWN] 还有晚上见。[UNKNOWN] 来呗。[UNKNOWN] 美陪。[UNKNOWN] 呸呸。[UNKNOWN] 拜拜谢雪上加炭火。[UNKNOWN] 中送风的人人欠舞。[UNKNOWN] 写星色摄影称笔芯。[UNKNOWN] 八百六。[UNKNOWN] 嗯。[UNKNOWN] 老啦。[UNKNOWN] 哼嗯  (💬 prpr(x22) / [UPOWER_1789460279_亲鼠你](x11) / 拜拜拜拜(x7) / 888888(x3) / 8888888(x3))
+[34m] 🔥 [UNKNOWN] 呵呵。[UNKNOWN] 我习惯习的。[UNKNOWN] 甜蜜汪汪aukista嗯。[UNKNOWN] 愿意妈么的。[UNKNOWN] 躲过你的梦。[UNKNOWN] 他me you kitty。[UNKNOWN] 带你游洒洒吧。[UNKNOWN] 嗯嗯。[UNKNOWN] 我独你的寂寞需要晚。[UNKNOWN] 地  (💬 [UPOWER_1789460279_亲鼠你](x8) / 咋这样(x4) / 啥意思(x3) / prpr(x3) / 哭哭)
+[36m] ▫️ [UNKNOWN] 一某个人我的梦。[UNKNOWN] f杠。[UNKNOWN] 快乐的梦霍西哥或基督德  (💬 [UPOWER_1789460279_亲鼠你](x4) / prpr(x4) / 守护(x3) / 124 / 咋这样)
